@@ -1,0 +1,9 @@
+mail.example.com에서 실행 (Postfix 3.8.6, 가상 망, 값은 실행마다 조금씩 다르다)
+# postqueue -p
+-Queue ID-  --Size-- ----Arrival Time---- -Sender/Recipient-------
+2C010C8974      349 Sat Nov  7 20:59:07  seoyun@example.com
+             (connect to mx.example.net[198.51.100.40]:25: Connection refused)
+                                         traveler@example.net
+# postqueue -f        # mx.example.net의 Postfix를 다시 켠 뒤
+# postqueue -p
+Mail queue is empty

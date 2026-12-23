@@ -1,0 +1,6 @@
+$ tshark -n -r lan.pcap -Y http.request -V | grep -v '^ '
+Frame 4: 144 bytes on wire (1152 bits), 144 bytes captured (1152 bits)
+Ethernet II, Src: 00:00:5e:00:53:21, Dst: 00:00:5e:00:53:01
+Internet Protocol Version 4, Src: 10.10.10.21, Dst: 203.0.113.10
+Transmission Control Protocol, Src Port: 52050, Dst Port: 80, Seq: 1, Ack: 1, Len: 78
+Hypertext Transfer Protocol

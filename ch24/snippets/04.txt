@@ -1,0 +1,12 @@
+office-gw 바깥 Link에서 캡처한 파일 (tshark 4.2.2, 가상 망)
+$ tshark -r tls.pcap -Y tls -T fields -e frame.number -e ip.src \
+    -e tls.record.content_type -e tls.record.opaque_type -e tls.handshake.type
+4       198.51.100.2    22              1
+6       203.0.113.10    22,20   23,23,23,23     2
+8       198.51.100.2    20      23
+9       198.51.100.2            23
+10      203.0.113.10            23
+11      203.0.113.10            23
+13      203.0.113.10            23
+15      203.0.113.10            23
+16      198.51.100.2            23

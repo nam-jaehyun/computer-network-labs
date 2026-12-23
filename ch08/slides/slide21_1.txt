@@ -1,0 +1,9 @@
+가상 망의 sw-3f와 pc-seoyun에서 실행 (Ubuntu 24.04, ping 출력 생략)
+sw-3f# ip -d link show br0 | grep -o 'ageing_time [0-9]*'
+ageing_time 30000
+sw-3f# bridge fdb show br br0 dynamic
+sw-3f#
+pc-seoyun$ ping -c 2 office-gw
+sw-3f# bridge -s fdb show br br0 dynamic
+00:00:5e:00:53:21 dev p1 used 2/2 master br0
+00:00:5e:00:53:01 dev p3 used 2/2 master br0

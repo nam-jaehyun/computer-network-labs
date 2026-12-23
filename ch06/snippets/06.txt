@@ -1,0 +1,9 @@
+# ip -s -s link show bsn0
+2: bsn0: <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> mtu 1500 qdisc fq_codel …
+    link/ppp
+    RX:  bytes packets errors dropped  missed   mcast
+           272       5      0       0       0       0
+    RX errors:  length    crc   frame    fifo overrun
+                     0      0       0       0       0
+    TX:  bytes packets errors dropped carrier collsns
+           272       5      0       0       0       0

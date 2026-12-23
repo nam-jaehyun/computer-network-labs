@@ -1,0 +1,10 @@
+pc-seoyun · Ubuntu 24.04 가상 망에서 관찰한 패킷 (식별자는 실행마다 달라질 수 있다)
+# tcpdump -i eth0 -n -t -v -x -c 1 icmp
+IP (tos 0x0, ttl 64, id 16755, offset 0, flags [DF], proto ICMP (1), length 84)
+    10.10.10.21 > 203.0.113.10: ICMP echo request, id 41744, seq 1, length 64
+        0x0000:  4500 0054 4173 4000 4001 a90c 0a0a 0a15
+        0x0010:  cb00 710a 0800 7d8a a310 0001 c0e8 ee6a
+        0x0020:  0000 0000 613d 0800 0000 0000 1011 1213
+        0x0030:  1415 1617 1819 1a1b 1c1d 1e1f 2021 2223
+        0x0040:  2425 2627 2829 2a2b 2c2d 2e2f 3031 3233
+        0x0050:  3435 3637

@@ -1,0 +1,5 @@
+격리된 가상 망의 모의 로그인 예시 (가상 계정과 가상 세션 값만 사용)
+$ tshark -r http.pcap -Y http.request -T fields -e ip.src \
+    -e http.request.method -e http.request.uri -e urlencoded-form.value -e http.cookie
+192.0.2.77      POST    /login  traveler77,jeju-2026
+192.0.2.77      GET     /mypage         sid=7e2c0ed5410e8b70

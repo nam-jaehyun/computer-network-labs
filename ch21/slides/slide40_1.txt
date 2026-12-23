@@ -1,0 +1,6 @@
+고객 PC에서 실행 (서버를 Redirect 설정으로 바꾼 뒤, U=http://www.example.com)
+$ curl -sIL --cacert ca.pem $U/tours/jeju | grep -iE '^(HTTP|location|strict)'
+HTTP/1.1 301 Moved Permanently
+Location: https://www.example.com/tours/jeju
+HTTP/2 200
+strict-transport-security: max-age=31536000

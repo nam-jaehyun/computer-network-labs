@@ -1,0 +1,13 @@
+직원 PC Shell에서 실행 (fr.pcap: 손실 1%에서 캡처한 Download, 값은 실행마다 조금씩 다르다)
+pc# tshark -r fr.pcap -Y "tcp.seq==1613270 || tcp.ack==1613270" -T fields -E header=y \
+      -e frame.time_relative -e ip.src -e tcp.seq -e tcp.ack -e tcp.len \
+      -e tcp.analysis.duplicate_ack_num | column -t
+frame.time_relative  ip.src        tcp.seq  tcp.ack  tcp.len  tcp.analysis.duplicate_ack_num
+0.533362000          10.10.10.21   89       1613270  0
+0.536781000          10.10.10.21   89       1613270  0        1
+0.536935000          10.10.10.21   89       1613270  0        2
+0.537053000          10.10.10.21   89       1613270  0        3
+0.543972000          10.10.10.21   89       1613270  0        4
+0.549126000          10.10.10.21   89       1613270  0        5
+0.550251000          10.10.10.21   89       1613270  0        6
+0.553285000          203.0.113.10  1613270  89       1448

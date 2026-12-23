@@ -1,0 +1,14 @@
+직원 PC에서 실행 (isp-gw에서 1,460 B Segment 하나를 버림, 세 번 실행 모두 같은 값)
+# tshark -r big.pcap \
+  -Y 'frame.number >= 11 && frame.number <= 15 || frame.number >= 33 && frame.number <= 35' \
+  -T fields -E header=y -e frame.number -e tcp.seq -e tcp.len -e tcp.ack \
+  -e tcp.options.sack_le -e tcp.options.sack_re | column -t
+frame.number  tcp.seq  tcp.len  tcp.ack  tcp.options.sack_le  tcp.options.sack_re
+11            87       0        3109
+12            4569     1460     87
+13            87       0        3109     4569                 6029
+14            6029     1460     87
+15            87       0        3109     4569                 7489
+33            87       0        3109     4569                 20190
+34            3109     1460     87
+35            87       0        20190

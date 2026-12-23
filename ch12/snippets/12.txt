@@ -1,0 +1,13 @@
+Terminal에서 실행 (Ubuntu 24.04)
+$ sudo ip netns exec pc ping -c 2 10.10.10.30
+PING 10.10.10.30 (10.10.10.30) 56(84) bytes of data.
+From 10.10.10.21 icmp_seq=1 Destination Host Unreachable
+From 10.10.10.21 icmp_seq=2 Destination Host Unreachable
+
+--- 10.10.10.30 ping statistics ---
+2 packets transmitted, 0 received, +2 errors, 100% packet loss, time 1041ms
+pipe 2
+$ sudo ip netns exec pc ip neigh
+10.10.10.30 dev eth0 FAILED
+10.10.10.1 dev eth0 lladdr 00:00:5e:00:53:01 DELAY
+$ sudo bash topo.sh down

@@ -1,0 +1,11 @@
+직원 PC에서 실행 (Ubuntu 24.04, OpenSSL 3.0.13, 가상 망)
+$ openssl s_client -connect www.example.com:443 -CAfile root.pem     -verify_hostname www.example.com -verify_return_error -brief </dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: O = Example Travel, CN = www.example.com
+Hash used: SHA256
+Signature type: ECDSA
+Verification: OK
+Server Temp Key: X25519, 253 bits
+DONE

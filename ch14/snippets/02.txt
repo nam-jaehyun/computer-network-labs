@@ -1,0 +1,8 @@
+pc-seoyun# ip route del default
+pc-seoyun# ping -c 2 www.example.com
+ping: connect: Network is unreachable
+pc-seoyun# ip route add default via 10.10.10.1
+pc-seoyun# ping -c 2 www.example.com
+PING www.example.com (203.0.113.10) 56(84) bytes of data.
+64 bytes from www.example.com (203.0.113.10): icmp_seq=1 ttl=62 time=12.3 ms
+64 bytes from www.example.com (203.0.113.10): icmp_seq=2 ttl=62 time=6.25 ms

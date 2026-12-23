@@ -1,0 +1,7 @@
+home-gw에서 실행 (FRRouting 8.4.4, 가상 망) (편집: 머리말 생략)
+home-gw# show ip bgp
+   Network          Next Hop            Metric LocPrf Weight Path
+*> 192.0.2.0/24     0.0.0.0                  0         32768 i
+*  203.0.113.0/24   198.51.100.17                          0 64502 64500 64500 i
+*>                  198.51.100.13                          0 64501 64500 i
+Displayed  2 routes and 3 total paths

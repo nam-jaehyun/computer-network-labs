@@ -1,0 +1,8 @@
+pc-seoyun에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+# tcpdump -i eth0 -n -t -v -c 3 icmp
+IP (tos 0x0, ttl 64, id 26391, offset 0, flags [+], proto ICMP (1), length 1500)
+    10.10.10.21 > 203.0.113.10: ICMP echo request, id 41973, seq 1, length 1480
+IP (tos 0x0, ttl 64, id 26391, offset 1480, flags [+], proto ICMP (1), length 1500)
+    10.10.10.21 > 203.0.113.10: ip-proto-1
+IP (tos 0x0, ttl 64, id 26391, offset 2960, flags [none], proto ICMP (1), length 1040)
+    10.10.10.21 > 203.0.113.10: ip-proto-1

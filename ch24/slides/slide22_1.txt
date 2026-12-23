@@ -1,0 +1,10 @@
+실습용 CA로 만든 Certificate (Ubuntu 24.04, OpenSSL 3.0.13, 날짜는 만든 시각에 따라 다르다)
+$ openssl x509 -in www.pem -noout -subject -issuer -dates -ext subjectAltName
+subject=O = Example Travel, CN = www.example.com
+issuer=O = Example Lab, CN = Example Lab Issuing CA
+notBefore=Nov  7 10:16:26 2026 GMT
+notAfter=Feb  5 10:16:26 2027 GMT
+X509v3 Subject Alternative Name:
+    DNS:www.example.com
+$ openssl verify -CAfile root.pem -untrusted inter.pem www.pem
+www.pem: OK

@@ -1,0 +1,5 @@
+가상 망 (iproute2 6.1.0, iperf3 3.16, 첫 명령은 office-gw, 나머지는 isp-gw, 각 3회 측정)
+# tc qdisc add dev wan0 root tbf rate 5mbit burst 10kb latency 50ms
+# tc qdisc add dev cust0 handle ffff: ingress
+# tc filter add dev cust0 parent ffff: protocol ip u32 match u32 0 0 \
+      police rate 5mbit burst 10kb drop flowid :1

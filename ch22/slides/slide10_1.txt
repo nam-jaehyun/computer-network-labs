@@ -1,0 +1,14 @@
+mail.example.com에서 실행 (가상 망)
+$ swaks -n --hide-informational \
+    --server mx.example.net \
+    --helo mail.example.com \
+    --from seoyun@example.com \
+    --to traveler@example.net --data @msg2.eml
+<-  220 mx.example.net ESMTP Postfix
+ -> EHLO mail.example.com
+<-  250-mx.example.net
+<-  250-PIPELINING
+<-  250-SIZE 10240000
+<-  250-ENHANCEDSTATUSCODES
+<-  250-8BITMIME
+<-  250 SMTPUTF8

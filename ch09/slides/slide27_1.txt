@@ -1,0 +1,8 @@
+Core Switch에서 실행 (Ubuntu 24.04, 가상 망, 편집: 긴 줄을 나누고 응답 두 줄은 뺐다)
+p1 · VLAN 10과 20에서 관찰한 요청
+00:00:5e:00:53:21 > 00:00:5e:00:53:01, ethertype 802.1Q (0x8100),
+  length 102: vlan 10, p 0, ethertype IPv4 (0x0800),
+  10.10.10.21 > 10.10.20.10: ICMP echo request, id 25615, seq 1, length 64
+00:00:5e:00:53:01 > 00:00:5e:00:53:10, ethertype 802.1Q (0x8100),
+  length 102: vlan 20, p 0, ethertype IPv4 (0x0800),
+  10.10.10.21 > 10.10.20.10: ICMP echo request, id 25615, seq 1, length 64

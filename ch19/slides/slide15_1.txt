@@ -1,0 +1,5 @@
+www.example.com에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+www# ss -tnp state listening state established '( sport = :7700 )' | tr -s ' '
+State Recv-Q Send-Q Local Address:Port Peer Address:Port Process
+LISTEN 0 8 0.0.0.0:7700 0.0.0.0:* users:(("rsvd",pid=373088,fd=3))
+ESTAB 0 0 203.0.113.10:7700 10.10.10.22:48796 users:(("rsvd",pid=373088,fd=4))

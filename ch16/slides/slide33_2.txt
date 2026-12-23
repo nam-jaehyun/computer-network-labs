@@ -1,0 +1,8 @@
+www에서 받기 (값은 실행마다 다르다)
+$ nc -lu 5000
+update 1
+update 4
+update 5
+update 7
+update 8
+update 9

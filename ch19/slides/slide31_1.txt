@@ -1,0 +1,3 @@
+rsv_udp.c 발췌 (C)
+struct timeval tv = {2, 0};                  /* 수신 대기 시간 2초 설정 */
+setsockopt(fd, SOL_SOCKET, SO_RCVTIMEO, &tv, sizeof tv);

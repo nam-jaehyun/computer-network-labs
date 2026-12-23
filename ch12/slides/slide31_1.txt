@@ -1,0 +1,7 @@
+office-gw에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+# tshark -n -r dhcp.pcap -Y dhcp -T fields -E separator=/s \
+    -e frame.time_relative -e ip.src -e ip.dst -e _ws.col.info
+0.000000000 0.0.0.0 255.255.255.255 DHCP Discover - Transaction ID 0xcb0dfb13
+0.000766460 10.10.10.1 10.10.10.22 DHCP Offer    - Transaction ID 0xcb0dfb13
+0.001459312 0.0.0.0 255.255.255.255 DHCP Request  - Transaction ID 0xcb0dfb13
+0.012908395 10.10.10.1 10.10.10.22 DHCP ACK      - Transaction ID 0xcb0dfb13

@@ -1,0 +1,10 @@
+office-gw와 pc-seoyun에서 실행 (Ubuntu 24.04, 가상 망)
+office-gw# ip route get 10.20.10.21
+RTNETLINK answers: No route to host
+pc-seoyun# ping -c 2 pc-busan
+PING pc-busan (10.20.10.21) 56(84) bytes of data.
+From office-gw (10.10.10.1) icmp_seq=1 Destination Host Unreachable
+From office-gw (10.10.10.1) icmp_seq=2 Destination Host Unreachable
+
+--- pc-busan ping statistics ---
+2 packets transmitted, 0 received, +2 errors, 100% packet loss, time 1040ms

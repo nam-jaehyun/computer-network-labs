@@ -1,0 +1,5 @@
+mail.example.com에서 실행 (dig 9.18, 가상 망)
+$ dig +short TXT example.com
+"v=spf1 ip4:203.0.113.25 -all"
+$ dig +short TXT _dmarc.example.com
+"v=DMARC1; p=reject; rua=mailto:dmarc@example.com"

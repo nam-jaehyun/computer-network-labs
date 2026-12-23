@@ -1,0 +1,9 @@
+고객 가정 PC에서 실행 (swaks 20240103, Postfix 3.8.6, 가상 망)
+$ swaks -n --hide-informational --server mail.example.com \
+    --helo home-pc --from someone@example.net \
+    --to friend@example.org | grep -E '^ ->|^<\*\*'
+ -> EHLO home-pc
+ -> MAIL FROM:<someone@example.net>
+ -> RCPT TO:<friend@example.org>
+<** 554 5.7.1 <friend@example.org>: Relay access denied
+ -> QUIT

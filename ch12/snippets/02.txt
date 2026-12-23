@@ -1,0 +1,8 @@
+pc-seoyun에서 실행 (Ubuntu 24.04, 가상 망), 첫 ping 약 60초 뒤
+# ping -c 1 office-gw >/dev/null
+# tshark -n -r arp2.pcap -T fields -E separator=/s \
+    -e eth.src -e eth.dst -e _ws.col.info
+00:00:5e:00:53:21 00:00:5e:00:53:01 Who has 10.10.10.1? Tell 10.10.10.21
+00:00:5e:00:53:01 00:00:5e:00:53:21 Who has 10.10.10.21? Tell 10.10.10.1
+00:00:5e:00:53:21 00:00:5e:00:53:01 10.10.10.21 is at 00:00:5e:00:53:21
+00:00:5e:00:53:01 00:00:5e:00:53:21 10.10.10.1 is at 00:00:5e:00:53:01

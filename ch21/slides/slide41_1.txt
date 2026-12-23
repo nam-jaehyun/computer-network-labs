@@ -1,0 +1,4 @@
+준비: Ubuntu VM에서 실행 (패키지 curl, openssl, nginx, python3)
+$ bash mkcert.sh && cp pki/ca.pem .  # 실습용 인증 기관과 서버 인증서
+$ sudo bash topo.sh up && sudo bash svc.sh
+$ sudo ip netns exec home bash       # 고객 PC 안의 셸 (root)

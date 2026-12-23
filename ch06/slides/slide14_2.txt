@@ -1,0 +1,7 @@
+실행 (Ubuntu 24.04, gcc 13.3)
+$ gcc -std=gnu11 -O2 \
+    -Wall -Wextra \
+    -o stuff stuff.c
+$ ./stuff
+before: 41 7E 42 7D 43
+after:  41 7D 5E 42 7D 5D 43

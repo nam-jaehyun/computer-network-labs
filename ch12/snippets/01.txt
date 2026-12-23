@@ -1,0 +1,9 @@
+pc-seoyun에서 실행 (Ubuntu 24.04, 가상 망)
+# ping -c 1 office-gw
+...
+# tshark -n -r arp.pcap -T fields -E separator=/s \
+    -e eth.dst -e _ws.col.info
+ff:ff:ff:ff:ff:ff Who has 10.10.10.1? Tell 10.10.10.21
+00:00:5e:00:53:21 10.10.10.1 is at 00:00:5e:00:53:01
+00:00:5e:00:53:01 Echo (ping) request  id=0xddfd, seq=1/256, ttl=64
+00:00:5e:00:53:21 Echo (ping) reply    id=0xddfd, seq=1/256, ttl=64 (request in 3)

@@ -1,0 +1,10 @@
+직원 PC에서 실행 (tshark 4.2.2, 편집: 줄 끝 Field 생략)
+$ tshark -r dl.pcap -c 6
+    1   0.000000  10.10.10.21 → 203.0.113.10 TCP 74 50592 → 80 [SYN] Seq=0
+    2   0.016271 203.0.113.10 → 10.10.10.21  TCP 74 80 → 50592 [SYN, ACK] Seq=0 Ack=1
+    3   0.016319  10.10.10.21 → 203.0.113.10 TCP 66 50592 → 80 [ACK] Seq=1 Ack=1
+    4   0.016479  10.10.10.21 → 203.0.113.10 HTTP 165 GET /download/brochure.pdf HTTP/1.1
+    5   0.032787 203.0.113.10 → 10.10.10.21  TCP 66 80 → 50592 [ACK] Seq=1 Ack=100
+    6   0.034631 203.0.113.10 → 10.10.10.21  TCP 263 HTTP/1.0 200 OK
+$ tshark -r dl.pcap -Y "http.request"
+    4   0.016479  10.10.10.21 → 203.0.113.10 HTTP 165 GET /download/brochure.pdf HTTP/1.1

@@ -1,0 +1,10 @@
+office-gw에서 실행 (RIP와 OSPF가 함께 동작)
+office-gw# show ip route 10.20.10.0/24
+Routing entry for 10.20.10.0/24
+  Known via "ospf", distance 110, metric 30, best
+  Last update 00:00:32 ago
+  * 10.255.0.6, via to-dc, weight 1
+Routing entry for 10.20.10.0/24
+  Known via "rip", distance 120, metric 2
+  Last update 00:01:31 ago
+    10.255.0.2, via to-busan, weight 1

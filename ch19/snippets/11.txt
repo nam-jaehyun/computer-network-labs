@@ -1,0 +1,15 @@
+rsvd_udp.c 발췌 (C, 오류 처리 일부 생략)
+for (;;) {
+    struct sockaddr_in peer;
+    socklen_t plen = sizeof peer;
+    char req[128], res[128], ip[INET_ADDRSTRLEN];
+    ssize_t n = recvfrom(fd, req, sizeof req - 1, 0,
+                         (struct sockaddr *)&peer, &plen);
+    if (n < 0)
+        continue;
+    req[n] = '\0';
+    inet_ntop(AF_INET, &peer.sin_addr, ip, sizeof ip);
+    printf("recvfrom %s:%d %zd bytes\n", ip, ntohs(peer.sin_port), n);
+    lookup(req, res, sizeof res);
+    sendto(fd, res, strlen(res), 0, (struct sockaddr *)&peer, plen);
+}

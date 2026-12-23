@@ -1,0 +1,4 @@
+직원 PC에서 실행 (가상 망, 사무실 회선 100 Mbps, 값은 실행마다 조금씩 다르다)
+$ curl -s -o /dev/null -w '%{size_download} B, %{time_total} s, %{speed_download} B/s\n' \
+    http://www.example.com/download/brochure.pdf
+10000000 B, 0.918864 s, 10883003 B/s

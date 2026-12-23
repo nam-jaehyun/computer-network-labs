@@ -1,0 +1,5 @@
+두 장치에서 실행 (Ubuntu 24.04, 가상 망), 8쪽의 ping 직후
+pc-seoyun# ip neigh
+10.10.10.1 dev eth0 lladdr 00:00:5e:00:53:01 REACHABLE
+office-gw# ip neigh
+10.10.10.21 dev lan0 lladdr 00:00:5e:00:53:21 REACHABLE

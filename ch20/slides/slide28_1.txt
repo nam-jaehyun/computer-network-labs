@@ -1,0 +1,5 @@
+직원 PC에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+$ dig +noedns wwww.example.com +noall +comments
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 4168
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 0

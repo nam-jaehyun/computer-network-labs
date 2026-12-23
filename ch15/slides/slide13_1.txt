@@ -1,0 +1,5 @@
+직원 PC에서 실행 (RIP만 동작할 때, 값은 실행마다 조금씩 다르다)
+$ traceroute busan-gw
+traceroute to busan-gw (10.20.10.1), 30 hops max, 60 byte packets
+ 1  office-gw (10.10.10.1)  0.071 ms  0.005 ms  0.004 ms
+ 2  busan-gw (10.20.10.1)  0.022 ms  0.006 ms  0.004 ms

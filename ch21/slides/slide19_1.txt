@@ -1,0 +1,7 @@
+고객 PC에서 실행 (Ubuntu 24.04, 가상 망)
+$ for p in /tours/jeju /tours/mars /mypage; do
+    curl -s -o /dev/null -w "%{http_code} $p\n" http://www.example.com$p
+done
+200 /tours/jeju
+404 /tours/mars
+401 /mypage

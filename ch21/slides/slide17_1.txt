@@ -1,0 +1,13 @@
+고객 PC에서 실행 (Ubuntu 24.04, 가상 망)
+$ curl -si -d 'tour=jeju&date=2026-12-24' http://www.example.com/bookings
+HTTP/1.1 201 Created
+Server: nginx
+Date: Sat, 07 Nov 2026 10:10:51 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Length: 23
+Connection: keep-alive
+Location: /bookings/1042
+
+booked jeju 2026-12-24
+$ curl -si -d 'tour=jeju&date=2026-12-24' http://www.example.com/bookings | grep Location
+Location: /bookings/1043

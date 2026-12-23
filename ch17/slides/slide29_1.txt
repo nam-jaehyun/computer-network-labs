@@ -1,0 +1,9 @@
+직원 PC에서 실행 (office-gw에서 요청 Segment 하나를 버림, 값은 실행마다 조금씩 다르다)
+# tshark -r req.pcap -t r.3 -c 6 \
+    -o 'gui.column.format:"No.","%m","Time","%t","Info","%i"' --disable-protocol http
+    1      0.000 46684 → 80 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 SACK_PERM WS=128
+    2      0.016 80 → 46684 [SYN, ACK] Seq=0 Ack=1 Win=64240 Len=0 MSS=1460 SACK_PERM WS=128
+    3      0.016 46684 → 80 [ACK] Seq=1 Ack=1 Win=64256 Len=0
+    4      0.016 46684 → 80 [PSH, ACK] Seq=1 Ack=1 Win=64256 Len=87
+    5      0.241 [TCP Retransmission] 46684 → 80 [PSH, ACK] Seq=1 Ack=1 Win=64256 Len=87
+    6      0.258 80 → 46684 [ACK] Seq=1 Ack=88 Win=64256 Len=0

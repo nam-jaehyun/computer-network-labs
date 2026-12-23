@@ -1,0 +1,13 @@
+rsvd.c 발췌 (C, 오류 처리 일부 생략)
+listen(lfd, 8);                                              /* ③ Queue 8 */
+printf("rsvd: listening on port %d\n", PORT);
+
+for (;;) {
+    struct sockaddr_in peer;
+    socklen_t plen = sizeof peer;
+    int cfd = accept(lfd, (struct sockaddr *)&peer, &plen);  /* ④ */
+    char ip[INET_ADDRSTRLEN];
+    inet_ntop(AF_INET, &peer.sin_addr, ip, sizeof ip);
+    printf("accept %s:%d\n", ip, ntohs(peer.sin_port));
+    serve(cfd);
+}

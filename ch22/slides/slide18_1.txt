@@ -1,0 +1,7 @@
+mail.example.com에서 실행 (dig 9.18, 가상 망)
+$ dig +noall +answer MX example.net
+example.net.            3600    IN      MX      10 mx.example.net.
+$ dig +noall +answer A mx.example.net
+mx.example.net.         3600    IN      A       198.51.100.40
+$ dig +noall +answer MX example.com
+example.com.            3600    IN      MX      10 mail.example.com.

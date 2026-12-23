@@ -1,0 +1,8 @@
+$ ss -tuln                      # ns1.example.com
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+udp   UNCONN 0      0       203.0.113.53:53        0.0.0.0:*
+tcp   LISTEN 0      32      203.0.113.53:53        0.0.0.0:*
+
+$ ss -tuln                      # www.example.com
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+tcp   LISTEN 0      5       203.0.113.10:80        0.0.0.0:*

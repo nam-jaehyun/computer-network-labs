@@ -1,0 +1,5 @@
+# ip link add veth0 type veth peer name veth1
+# ip -br link show veth0
+veth0@veth1      DOWN           86:c1:05:08:50:7f <BROADCAST,MULTICAST,M-DOWN>
+veth0@veth1      DOWN           3e:13:4a:31:19:b5 <BROADCAST,MULTICAST,M-DOWN>
+veth0@veth1      DOWN           3a:d7:38:d2:7e:b2 <BROADCAST,MULTICAST,M-DOWN>

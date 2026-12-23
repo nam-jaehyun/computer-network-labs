@@ -1,0 +1,11 @@
+Terminal에서 실행 (Ubuntu 24.04, 일부 줄 생략)
+$ sudo ip netns exec pc ip neigh flush dev eth0
+$ sudo ip netns exec pc ping -c 1 office-gw
+$ sudo ip netns exec pc ip neigh
+10.10.10.1 dev eth0 lladdr 00:00:5e:00:53:01 REACHABLE
+(1분 뒤)
+$ sudo ip netns exec pc ip neigh
+10.10.10.1 dev eth0 lladdr 00:00:5e:00:53:01 STALE
+$ sudo ip netns exec pc ping -c 1 office-gw >/dev/null
+$ sudo ip netns exec pc ip neigh
+10.10.10.1 dev eth0 lladdr 00:00:5e:00:53:01 DELAY

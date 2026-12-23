@@ -1,0 +1,9 @@
+pc-seoyun에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+# tshark -n -r ping1.pcap -T fields -E separator=/s \
+    -e frame.time_relative -e _ws.col.info
+0.000000000 Echo (ping) request  id=0xdf51, seq=1/256, ttl=64
+0.016205022 Echo (ping) reply    id=0xdf51, seq=1/256, ttl=62 (request in 1)
+1.001606476 Echo (ping) request  id=0xdf51, seq=2/512, ttl=64
+1.017984508 Echo (ping) reply    id=0xdf51, seq=2/512, ttl=62 (request in 3)
+2.003237782 Echo (ping) request  id=0xdf51, seq=3/768, ttl=64
+2.019600705 Echo (ping) reply    id=0xdf51, seq=3/768, ttl=62 (request in 5)

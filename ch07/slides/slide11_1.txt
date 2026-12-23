@@ -1,0 +1,3 @@
+pc-seoyun에서 실행 (Ubuntu 24.04, 가상 망)
+$ ip -br link show eth0
+eth0@if3         UP             00:00:5e:00:53:21 <BROADCAST,MULTICAST,UP,LOWER_UP>

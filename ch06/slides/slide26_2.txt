@@ -1,0 +1,8 @@
+실행 (Ubuntu 24.04, gcc 13.3)
+$ gcc -std=gnu11 -O2 \
+    -Wall -Wextra \
+    -o crc32 crc32.c
+$ ./crc32
+123456789  -> CBF43926
+RESV 3021  -> A8A06087
+RESV 3121  -> A9620AB0

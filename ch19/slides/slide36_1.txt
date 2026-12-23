@@ -1,0 +1,9 @@
+www.example.com에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+www# ps -o pid,ppid,cmd -C rsvd_fork
+    PID    PPID CMD
+ 373154  373153 ./rsvd_fork
+ 373162  373154 ./rsvd_fork
+www# ss -tnp state listening state established '( sport = :7700 )' | tr -s ' '
+State Recv-Q Send-Q Local Address:Port Peer Address:Port Process
+LISTEN 0 8 0.0.0.0:7700 0.0.0.0:* users:(("rsvd_fork",pid=373154,fd=3))
+ESTAB 0 0 203.0.113.10:7700 10.10.10.22:40744 users:(("rsvd_fork",pid=373162,fd=4))

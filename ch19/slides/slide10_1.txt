@@ -1,0 +1,8 @@
+pc-seoyun과 www.example.com에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+pc-seoyun$ sysctl net.ipv4.ip_local_port_range
+net.ipv4.ip_local_port_range = 32768    60999
+www$ ./rsvd
+rsvd: listening on port 7700
+accept 10.10.10.21:42748
+accept 10.10.10.21:42764
+accept 10.10.10.22:48790

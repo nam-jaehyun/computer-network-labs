@@ -1,0 +1,7 @@
+pc-seoyun에서 실행 (Ubuntu 24.04, 가상 망)
+# ip neigh flush dev eth0
+# ip neigh
+# ping -c 1 office-gw
+...
+# ip neigh
+10.10.10.1 dev eth0 lladdr 00:00:5e:00:53:01 REACHABLE

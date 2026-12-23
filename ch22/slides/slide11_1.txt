@@ -1,0 +1,11 @@
+앞 페이지 명령의 출력 (값은 실행마다 다를 수 있다)
+ -> MAIL FROM:<seoyun@example.com>
+<-  250 2.1.0 Ok
+ -> RCPT TO:<traveler@example.net>
+<-  250 2.1.5 Ok
+ -> DATA
+<-  354 End data with <CR><LF>.<CR><LF>
+ -> 9 lines sent
+<-  250 2.0.0 Ok: queued as DF3E8C9611
+ -> QUIT
+<-  221 2.0.0 Bye

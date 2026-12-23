@@ -1,0 +1,14 @@
+직원 PC에서 실행 (swaks 20240103, Postfix 3.8.6, 가상 망)
+$ swaks -n --hide-informational --server mail.example.com --port 587 \
+    --helo pc-seoyun --auth PLAIN --auth-user seoyun@example.com \
+    --auth-password Gr2026-seoyun --from seoyun@example.com \
+    --to traveler@example.net --data @msg2.eml | grep -E 'STARTTLS|AUTH|235'
+<-  250-STARTTLS
+<-  250-AUTH PLAIN LOGIN
+ -> AUTH PLAIN AHNlb3l1bkBleGFtcGxlLmNvbQBHcjIwMjYtc2VveXVu
+<-  235 2.7.0 Authentication successful
+$ echo AHNlb3l1bkBleGFtcGxlLmNvbQBHcjIwMjYtc2VveXVu | base64 -d | od -c
+0000000  \0   s   e   o   y   u   n   @   e   x   a   m   p   l   e   .
+0000020   c   o   m  \0   G   r   2   0   2   6   -   s   e   o   y   u
+0000040   n
+0000041

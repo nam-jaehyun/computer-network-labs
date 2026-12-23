@@ -1,0 +1,22 @@
+고객 가정 PC에서 실행 (Dovecot 2.3.21, 가상 망, 긴 줄은 72자에서 자르고 일부 줄은 생략)
+$ python3 dialog.py mx.example.net 143 imap.txt
+S: * OK [CAPABILITY IMAP4rev1 IDLE UIDPLUS MOVE AUTH=PLAIN AUTH=LOGIN] mx.e…
+C: a1 LOGIN traveler@example.net Trip-2026-net
+S: a1 OK [CAPABILITY IMAP4rev1 IDLE UIDPLUS MOVE] Logged in
+C: a2 SELECT INBOX
+S: * FLAGS (\Answered \Flagged \Deleted \Seen \Draft)
+S: * 3 EXISTS
+S: * OK [UNSEEN 1] First unseen.
+S: (PERMANENTFLAGS, RECENT, UIDVALIDITY, UIDNEXT 줄 생략)
+S: a2 OK [READ-WRITE] Select completed (0.017 + 0.000 + 0.016 secs).
+C: a3 FETCH 2 (FLAGS BODY.PEEK[HEADER.FIELDS (SUBJECT)])
+S: * 2 FETCH (FLAGS (\Recent) BODY[HEADER.FIELDS (SUBJECT)] {73}
+S: Subject: =?utf-8?b?7JiI7JW9IO2ZleyglSDslYjrgrQgKEdSLTI2MTEtMDA0Mik=?=
+S: )
+S: a3 OK Fetch completed (0.002 + 0.000 + 0.001 secs).
+C: a4 STORE 2 +FLAGS (\Seen)
+S: * 2 FETCH (FLAGS (\Seen \Recent))
+S: a4 OK Store completed (0.001 + 0.000 secs).
+C: a5 LOGOUT
+S: * BYE Logging out
+S: a5 OK Logout completed (0.001 + 0.000 secs).

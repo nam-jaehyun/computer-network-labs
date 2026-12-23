@@ -1,0 +1,6 @@
+www.example.com에서 실행 (Ubuntu 24.04, NAT 없는 가상 망, 값은 실행마다 조금씩 다르다)
+$ ss -tn state established '( sport = :80 )'
+Recv-Q Send-Q Local Address:Port Peer Address:Port Process
+0      0       203.0.113.10:80    10.10.10.21:39596
+0      0       203.0.113.10:80    10.10.10.21:39608
+0      0       203.0.113.10:80    10.10.10.22:60204

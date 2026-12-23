@@ -1,0 +1,10 @@
+준비 파일 dhcp.conf (dnsmasq 설정, 주석 줄 생략)
+interface=lan0
+bind-interfaces
+port=0
+dhcp-range=10.10.10.100,10.10.10.199,255.255.255.0,12h
+dhcp-option=option:router,10.10.10.1
+dhcp-host=00:00:5e:00:53:21,10.10.10.21
+dhcp-host=00:00:5e:00:53:22,10.10.10.22
+dhcp-leasefile=/tmp/dhcp.leases
+pid-file=/tmp/dnsmasq.pid

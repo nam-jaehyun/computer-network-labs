@@ -1,0 +1,12 @@
+새 빈 폴더에서 실행 (Ubuntu 24.04, OpenSSL 3.0.13, 실습용 키만 사용)
+$ openssl genpkey -algorithm ed25519 -out seoyun.key
+$ openssl pkey -in seoyun.key -pubout -out seoyun.pub
+$ printf 'refund booking=GR2611 amount=120000' > order.txt
+$ openssl pkeyutl -sign -inkey seoyun.key -rawin -in order.txt -out order.sig
+$ wc -c order.sig
+64 order.sig
+$ openssl pkeyutl -verify -pubin -inkey seoyun.pub -rawin -in order.txt -sigfile order.sig
+Signature Verified Successfully
+$ printf 'refund booking=GR2611 amount=920000' > order.txt
+$ openssl pkeyutl -verify -pubin -inkey seoyun.pub -rawin -in order.txt -sigfile order.sig
+Signature Verification Failure

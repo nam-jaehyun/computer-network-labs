@@ -1,0 +1,11 @@
+rsvd_fork.c 발췌 (C, 오류 처리 일부 생략, serve()는 rsvd.c와 같다)
+signal(SIGCHLD, SIG_IGN);           /* 끝난 자식을 Kernel이 거둔다 */
+for (;;) {
+    int cfd = accept(lfd, NULL, NULL);
+    if (fork() == 0) {              /* 자식: 이 연결만 처리 */
+        close(lfd);
+        serve(cfd);
+        _exit(0);
+    }
+    close(cfd);                     /* 부모: 곧바로 다음 accept */
+}

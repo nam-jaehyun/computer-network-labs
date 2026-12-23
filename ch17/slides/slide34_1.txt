@@ -1,0 +1,6 @@
+직원 PC에서 실행 (tshark 4.2.2, 가상 망, 값은 실행마다 조금씩 다르다)
+# tshark -r trip.pcap -t r.3 -Y "frame.number >= 12" \
+    -o 'gui.column.format:"No.","%m","Time","%t","Info","%i"' --disable-protocol http
+   12      0.054 80 → 43634 [FIN, PSH, ACK] Seq=3108 Ack=88 Win=64256 Len=1080
+   13      0.054 43634 → 80 [FIN, ACK] Seq=88 Ack=4189 Win=72960 Len=0
+   14      0.071 80 → 43634 [ACK] Seq=4189 Ack=89 Win=64256 Len=0

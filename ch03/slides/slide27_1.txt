@@ -1,0 +1,7 @@
+직원 PC에서 실행 (가상 망, 값과 손실 수는 실행마다 다르다)
+$ ping -c 20 -i 0.2 -q www.example.com | tail -2          # 변동·손실을 넣기 전
+20 packets transmitted, 20 received, 0% packet loss, time 3814ms
+rtt min/avg/max/mdev = 16.099/16.360/16.487/0.128 ms
+$ ping -c 20 -i 0.2 -q www.example.com | tail -2          # 넣은 뒤
+20 packets transmitted, 18 received, 10% packet loss, time 3826ms
+rtt min/avg/max/mdev = 13.438/16.471/19.241/1.653 ms

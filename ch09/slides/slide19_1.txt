@@ -1,0 +1,8 @@
+3층 스위치에서 실행 (Ubuntu 24.04, 가상 망)
+# bridge vlan show
+port              vlan-id
+p1                10 PVID Egress Untagged
+p2                30 PVID Egress Untagged
+p24               10
+                  30
+                  99

@@ -1,0 +1,12 @@
+rsv.c 발췌 (C, 오류 처리 일부 생략)
+struct addrinfo hints = {0}, *ai;
+hints.ai_family = AF_INET;                           /* IPv4 */
+hints.ai_socktype = SOCK_STREAM;                     /* TCP */
+getaddrinfo("www.example.com", port, &hints, &ai);   /* 이름 → Socket 주소 */
+
+int fd = socket(ai->ai_family, ai->ai_socktype, ai->ai_protocol);
+if (connect(fd, ai->ai_addr, ai->ai_addrlen) < 0) {  /* 연결 설정 */
+    perror("connect");
+    return 1;
+}
+freeaddrinfo(ai);

@@ -1,0 +1,14 @@
+서버에서 Capture, pc-seoyun은 ./rsv K7Q2M9 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 다르다)
+www# tcpdump -i eth0 -w tcp.pcap -U tcp port 7700
+www# tcpdump -r tcp.pcap -t 2>/dev/null | head -10 \
+       | sed -E 's/, (win|options) .*//; s/^IP //'
+pc-seoyun.42748 > www.example.com.7700: Flags [S], seq 2179563457
+www.example.com.7700 > pc-seoyun.42748: Flags [S.], seq 827936164, ack 2179563458
+pc-seoyun.42748 > www.example.com.7700: Flags [.], ack 1
+pc-seoyun.42748 > www.example.com.7700: Flags [P.], seq 1:15, ack 1
+www.example.com.7700 > pc-seoyun.42748: Flags [.], ack 15
+www.example.com.7700 > pc-seoyun.42748: Flags [P.], seq 1:29, ack 15
+www.example.com.7700 > pc-seoyun.42748: Flags [F.], seq 29, ack 15
+pc-seoyun.42748 > www.example.com.7700: Flags [.], ack 29
+pc-seoyun.42748 > www.example.com.7700: Flags [F.], seq 15, ack 30
+www.example.com.7700 > pc-seoyun.42748: Flags [.], ack 16

@@ -1,0 +1,7 @@
+pc-seoyun$ curl -4 -s http://www.example.com/
+reservation page
+pc-seoyun$ curl -6 -s http://www.example.com/
+reservation page
+[www.example.com 접속 기록]
+::ffff:198.51.100.2 - - [07/Nov/2026 11:52:54] "GET / HTTP/1.1" 200 -
+2001:db8:10:10:200:5eff:fe00:5321 - - [07/Nov/2026 11:52:54] "GET / HTTP/1.1" 200 -

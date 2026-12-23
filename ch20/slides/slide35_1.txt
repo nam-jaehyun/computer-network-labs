@@ -1,0 +1,5 @@
+직원 PC에서 실행 (Ubuntu 24.04, 가상 망)
+$ dig +nocmd @203.0.113.53 example.com AXFR
+; Transfer failed.
+$ dig @198.51.100.120 +norec www.example.com +noall +answer
+www.example.com.        300     IN      A       203.0.113.10

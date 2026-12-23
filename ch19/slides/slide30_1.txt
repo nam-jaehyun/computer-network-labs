@@ -1,0 +1,8 @@
+www.example.com과 pc-seoyun에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+www$ ./rsvd_udp
+rsvd_udp: waiting on port 7700
+recvfrom 10.10.10.21:54904 14 bytes
+recvfrom 10.10.10.21:54904 14 bytes
+pc-seoyun$ ./rsv_udp K7Q2M9 P3X8D1
+OK K7Q2M9 JEJU 2026-12-24 2
+NOTFOUND

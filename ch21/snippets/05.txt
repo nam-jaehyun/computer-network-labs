@@ -1,0 +1,6 @@
+고객 PC에서 실행 (값은 실행마다 조금씩 다르다, ca.pem은 실습용 CA의 Certificate)
+$ F='connect=%{time_connect} tls=%{time_appconnect} first_byte=%{time_starttransfer}\n'
+$ curl -so /dev/null -w "$F" http://www.example.com/tours/jeju
+connect=0.020589 tls=0.000000 first_byte=0.041233
+$ curl -so /dev/null -w "$F" --cacert ca.pem https://www.example.com/tours/jeju
+connect=0.020863 tls=0.053666 first_byte=0.074751

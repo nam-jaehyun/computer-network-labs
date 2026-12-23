@@ -1,0 +1,6 @@
+office-gw# conntrack -L -p tcp --dport 80
+conntrack v1.4.8 (conntrack-tools): 2 flow entries have been shown.
+tcp      6 431998 ESTABLISHED src=10.10.10.21 dst=203.0.113.10 sport=40000 dport=80
+    src=203.0.113.10 dst=198.51.100.2 sport=80 dport=40000 [ASSURED] mark=0 use=1
+tcp      6 431999 ESTABLISHED src=10.10.10.22 dst=203.0.113.10 sport=40000 dport=80
+    src=203.0.113.10 dst=198.51.100.2 sport=80 dport=32659 [ASSURED] mark=0 use=1

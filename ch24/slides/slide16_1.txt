@@ -1,0 +1,5 @@
+직원 PC에서 줄바꿈 없이 입력한 예 (Ubuntu 24.04, coreutils 9.4)
+$ printf 'booking=GR2611 amount=120000' | sha256sum
+859f4ea03d3c6c92b403f04e793c3f393f24e97d0cb3adf4e21ced7fea92b5be  -
+$ printf 'booking=GR2611 amount=920000' | sha256sum
+31e379f3494ac426378cf7bb737e86d21aa1ad660258c91f80ff5cee939564ef  -

@@ -1,0 +1,12 @@
+jeju-guest1, 주소를 10.20.20.70/24로 잘못 넣은 상태 (가상 망, time 값은 실행마다 다르다)
+# ip route get 10.20.20.10
+10.20.20.10 dev eth0 src 10.20.20.70 uid 0 
+    cache 
+# ping -c 2 jeju-pc1
+PING jeju-pc1 (10.20.20.10) 56(84) bytes of data.
+From jeju-guest1 (10.20.20.70) icmp_seq=1 Destination Host Unreachable
+From jeju-guest1 (10.20.20.70) icmp_seq=2 Destination Host Unreachable
+
+--- jeju-pc1 ping statistics ---
+2 packets transmitted, 0 received, +2 errors, 100% packet loss, time 1006ms
+pipe 2

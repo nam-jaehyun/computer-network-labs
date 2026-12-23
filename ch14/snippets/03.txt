@@ -1,0 +1,8 @@
+office-gw# ip route
+default via 198.51.100.1 dev wan0 
+unreachable 10.0.0.0/8 
+10.10.10.0/24 dev lan0 proto kernel scope link src 10.10.10.1 
+10.10.20.0/24 dev srv0 proto kernel scope link src 10.10.20.1 
+10.20.0.0/16 via 10.255.0.2 dev bsn0 
+10.255.0.0/30 dev bsn0 proto kernel scope link src 10.255.0.1 
+198.51.100.0/30 dev wan0 proto kernel scope link src 198.51.100.2 

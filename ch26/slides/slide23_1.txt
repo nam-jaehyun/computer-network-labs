@@ -1,0 +1,13 @@
+Ubuntu 24.04, 가상 망 (시간 값은 실행마다 조금씩 다르다)
+office-gw# ip route
+default via 198.51.100.1 dev wan0 metric 100
+default via 198.51.100.25 dev wan1 metric 200
+10.10.10.0/24 dev lan0 proto kernel scope link src 10.10.10.1
+198.51.100.0/30 dev wan0 proto kernel scope link src 198.51.100.2
+198.51.100.24/30 dev wan1 proto kernel scope link src 198.51.100.26
+
+pc-seoyun$ traceroute -q 1 www.example.com
+traceroute to www.example.com (203.0.113.10), 30 hops max, 60 byte packets
+ 1  office-gw (10.10.10.1)  0.072 ms
+ 2  isp-gw (198.51.100.1)  6.097 ms
+ 3  www.example.com (203.0.113.10)  16.223 ms

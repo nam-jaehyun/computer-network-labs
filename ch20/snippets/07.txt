@@ -1,0 +1,13 @@
+직원 PC에서 실행 (편집: 빈 줄 생략)
+$ dig +nocmd +noedns www.example.com
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 56456
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+;; QUESTION SECTION:
+;www.example.com.               IN      A
+;; ANSWER SECTION:
+www.example.com.        286     IN      A       203.0.113.10
+;; Query time: 0 msec
+;; SERVER: 10.10.20.53#53(10.10.20.53) (UDP)
+;; WHEN: Sat Nov 07 09:51:02 UTC 2026
+;; MSG SIZE  rcvd: 49

@@ -1,0 +1,8 @@
+jeju-gw에서 실행 (Ubuntu 24.04, 가상 망)
+# ip route
+10.10.0.0/16 via 10.255.0.13 dev hq 
+10.20.20.0/26 dev staff proto kernel scope link src 10.20.20.1 
+10.20.20.64/27 dev guest proto kernel scope link src 10.20.20.65 
+10.20.20.96/28 dev device proto kernel scope link src 10.20.20.97 
+10.20.20.112/29 dev mgmt proto kernel scope link src 10.20.20.113 
+10.255.0.12/30 dev hq proto kernel scope link src 10.255.0.14 

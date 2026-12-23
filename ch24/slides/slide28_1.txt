@@ -1,0 +1,11 @@
+직원 PC에서 실행 (Ubuntu 24.04, curl 8.5.0, 가상 망)
+$ curl -sS -o /dev/null -w '%{http_code}\n' https://www.example.com/
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+000
+$ curl -s -o /dev/null -w '%{http_code}\n' --cacert root.pem https://www.example.com/
+200

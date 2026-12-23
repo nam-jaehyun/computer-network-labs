@@ -1,0 +1,14 @@
+고객 PC에서 실행 (Ubuntu 24.04, 가상 망, 응답의 Header 부분만 출력)
+$ printf 'GET /tours/jeju HTTP/1.1\r\nHost: www.example.com\r\nConnection: close\r\n\r\n' \
+    | nc www.example.com 80 | head -11
+HTTP/1.1 200 OK
+Server: nginx
+Date: Sat, 07 Nov 2026 10:10:51 GMT
+Content-Type: text/html
+Content-Length: 604
+Last-Modified: Sat, 07 Nov 2026 09:52:28 GMT
+Connection: close
+ETag: "6aeef4dc-25c"
+Expires: Sat, 07 Nov 2026 10:11:51 GMT
+Cache-Control: max-age=60
+Accept-Ranges: bytes

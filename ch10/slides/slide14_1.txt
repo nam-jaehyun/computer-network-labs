@@ -1,0 +1,6 @@
+번호와 이름의 대응표 (Ubuntu 24.04, 가상 망)
+$ grep -wE '^(icmp|tcp|udp|ospf)' /etc/protocols
+icmp    1       ICMP            # internet control message protocol
+tcp     6       TCP             # transmission control protocol
+udp     17      UDP             # user datagram protocol
+ospf    89      OSPFIGP         # Open Shortest Path First IGP

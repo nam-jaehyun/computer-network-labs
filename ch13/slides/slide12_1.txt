@@ -1,0 +1,9 @@
+가상 망의 요청과 캡처 결과 (Ubuntu 24.04, tcpdump 4.99.4) · 변환된 포트는 달라질 수 있다
+pc-seoyun$ curl -s --local-port 40000 http://www.example.com/
+pc-taemin$ curl -s --local-port 40000 http://www.example.com/
+office-gw# tcpdump -i lan0 -nn -t -q -c 2 'tcp[tcpflags] == tcp-syn'
+IP 10.10.10.21.40000 > 203.0.113.10.80: tcp 0
+IP 10.10.10.22.40000 > 203.0.113.10.80: tcp 0
+office-gw# tcpdump -i wan0 -nn -t -q -c 2 'tcp[tcpflags] == tcp-syn'
+IP 198.51.100.2.40000 > 203.0.113.10.80: tcp 0
+IP 198.51.100.2.32659 > 203.0.113.10.80: tcp 0

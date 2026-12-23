@@ -1,0 +1,14 @@
+고객 PC Shell에서 실행 (Ubuntu 24.04, 가상 망)
+# curl -sv -o /dev/null http://www.example.com/mypage 2>&1 | grep '^[<>]'
+> GET /mypage HTTP/1.1
+> Host: www.example.com
+> User-Agent: curl/8.5.0
+> Accept: */*
+>
+< HTTP/1.1 401 Unauthorized
+< Server: nginx
+< Date: Sat, 07 Nov 2026 10:10:51 GMT
+< Content-Type: text/plain; charset=utf-8
+< Content-Length: 15
+< Connection: keep-alive
+<

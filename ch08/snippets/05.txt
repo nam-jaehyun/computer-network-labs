@@ -1,0 +1,12 @@
+sw-3f$ cat /sys/class/net/br0/bridge/{bridge_id,root_id,root_port,root_path_cost}
+8000.00005e0053b3
+1000.00005e0053c1
+1
+4
+sw-3f$ bridge -j link show | jq -r '.[] | "\(.ifname) \(.state) cost \(.cost)"'
+p1 forwarding cost 4
+p2 blocking cost 4
+p3 forwarding cost 2
+p4 forwarding cost 2
+pc-taemin$ sudo tshark ... arp | wc -l
+1

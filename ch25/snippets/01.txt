@@ -1,0 +1,6 @@
+office-gw에서 실행 (tshark 4.2.2, 가상 망, 편집: 출력의 열 일부만 실음)
+$ tshark -r wan.pcap -q -z conv,ip
+                               <- Bytes    -> Bytes    Total
+10.10.10.22 <-> 203.0.113.30   256 kB      10 MB       10 MB
+10.10.10.21 <-> 203.0.113.10   6114 kB     77 kB       6191 kB
+10.10.10.21 <-> 203.0.113.30   1679 bytes  2564 kB     2566 kB

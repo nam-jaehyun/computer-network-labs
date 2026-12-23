@@ -1,0 +1,5 @@
+pc-taemin$ sudo tshark -i eth0 \
+  -T fields -E separator=/s \
+  -e eth.src -e eth.dst \
+  -e _ws.col.Protocol
+00:00:5e:00:53:21 ff:ff:ff:ff:ff:ff ARP

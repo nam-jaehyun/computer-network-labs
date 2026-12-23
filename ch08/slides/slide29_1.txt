@@ -1,0 +1,13 @@
+Ubuntu 24.04 · Loop 유지 1초 · 포트당 지연 1 ms · ARP 관찰 3초 · monitor 앞 4줄
+pc-seoyun$ arping -c 1 -I eth0 10.10.10.99
+ARPING 10.10.10.99 from 10.10.10.21 eth0
+Sent 1 probes (1 broadcast(s))
+Received 0 response(s)
+pc-taemin$ sudo tshark -i eth0 -a duration:3 -T fields -E separator=/s \
+    -e eth.src -e eth.dst -e _ws.col.Protocol arp | wc -l
+653
+core-sw2# bridge monitor fdb
+00:00:5e:00:53:21 dev p2 master br0
+00:00:5e:00:53:21 dev p1 master br0
+00:00:5e:00:53:21 dev p2 master br0
+00:00:5e:00:53:21 dev p1 master br0

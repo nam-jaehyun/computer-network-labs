@@ -1,0 +1,7 @@
+직원 PC에서 실행 (Ubuntu 24.04, 가상 망)
+$ printf '확정' | xxd -g1
+00000000: ed 99 95 ec a0 95                                ......
+$ printf '확정' | base64
+7ZmV7KCV
+$ echo 7JiI7JW9IO2ZleyglSDslYjrgrQgKEdSLTI2MTEtMDA0Mik= | base64 -d
+예약 확정 안내 (GR-2611-0042)

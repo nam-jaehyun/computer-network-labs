@@ -1,0 +1,9 @@
+직원 PC Shell에서 실행 (jobs로 tcpdump의 작업 번호가 1인지 확인한 예)
+# tcpdump -n -i eth0 -w dl.pcap tcp port 80 &
+tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+# curl -s -o /dev/null -w '%{speed_download}\n' http://www.example.com/download/brochure.pdf
+10882387
+# kill %1    # 작업 1이 tcpdump일 때만 사용
+10602 packets captured
+10692 packets received by filter
+0 packets dropped by kernel

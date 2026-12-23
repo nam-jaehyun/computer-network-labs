@@ -1,0 +1,14 @@
+office-gw에서 실행 (Ubuntu 24.04, 가상 망)
+office-gw# ip -br -4 addr
+lo               UNKNOWN        127.0.0.1/8 
+lan0@if2         UP             10.10.10.1/24 
+srv0@if2         UP             10.10.20.1/24 
+wan0@if2         UP             198.51.100.2/30 
+bsn0@if2         UP             10.255.0.1/30 
+office-gw# ip route
+default via 198.51.100.1 dev wan0 
+unreachable 10.0.0.0/8 
+10.10.10.0/24 dev lan0 proto kernel scope link src 10.10.10.1 
+10.10.20.0/24 dev srv0 proto kernel scope link src 10.10.20.1 
+10.255.0.0/30 dev bsn0 proto kernel scope link src 10.255.0.1 
+198.51.100.0/30 dev wan0 proto kernel scope link src 198.51.100.2 

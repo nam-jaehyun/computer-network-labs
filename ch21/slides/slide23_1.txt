@@ -1,0 +1,8 @@
+고객 PC에서 실행 (Ubuntu 24.04, 가상 망, U=http://www.example.com, sid 값은 실행마다 다르다)
+$ curl -si -c jar.txt -d 'id=traveler77&pw=jeju-2026' $U/login | grep -iE 'HTTP/|cookie'
+HTTP/1.1 200 OK
+Set-Cookie: sid=6cee83d37d02ea8a; Path=/; HttpOnly
+$ curl -s -b jar.txt $U/mypage
+traveler77: 2 bookings
+$ curl -s $U/mypage
+login required

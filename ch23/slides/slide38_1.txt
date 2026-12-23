@@ -1,0 +1,11 @@
+local.rules와 실행 결과 (Suricata 7.0.3, 가상 망, 경보 순서는 실행마다 다르다)
+alert http any any -> $HOME_NET 80 (msg:"path traversal in URI"; \
+    flow:to_server,established; http.uri; content:"../"; sid:1000001; rev:1;)
+alert tcp any any -> $HOME_NET 80 (msg:"possible SYN flood"; flags:S; \
+    threshold:type both, track by_src, count 100, seconds 1; sid:1000002; rev:1;)
+
+$ suricata -r ids.pcap -S local.rules -k none -l ids_log \
+      --set vars.address-groups.HOME_NET="[203.0.113.0/24]"
+$ jq -r 'select(.event_type == "alert") | "\(.src_ip) \(.alert.signature)"' ids_log/eve.json
+192.0.2.66 path traversal in URI
+192.0.2.66 possible SYN flood

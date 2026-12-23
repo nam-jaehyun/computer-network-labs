@@ -1,0 +1,4 @@
+직원 PC에서 보내기 (가상 망, 구간 손실 20%)
+$ for i in $(seq 1 10); do
+>   echo "update $i"; sleep 0.2
+> done | nc -u -q1 www.example.com 5000

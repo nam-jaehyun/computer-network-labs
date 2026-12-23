@@ -1,0 +1,7 @@
+직원 PC에서 실행 (tshark 4.2.2, 가상 망, 값은 실행마다 조금씩 다르다)
+$ nc -vz www.example.com 8080
+nc: connect to www.example.com (203.0.113.10) port 8080 (tcp) failed: Connection refused
+# tshark -r ref.pcap -t r.3 \
+    -o 'gui.column.format:"No.","%m","Time","%t","Info","%i"' --disable-protocol http
+    1      0.000 44486 → 8080 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 SACK_PERM WS=128
+    2      0.016 8080 → 44486 [RST, ACK] Seq=1 Ack=1 Win=0 Len=0

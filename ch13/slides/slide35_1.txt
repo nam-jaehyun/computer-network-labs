@@ -1,0 +1,11 @@
+가상 망에서 실행 (Ubuntu 24.04, iproute2 6.1.0, 남은 시간은 실행마다 다르다, 편집: 긴 줄은 나눔)
+pc-seoyun$ ip -6 addr show dev eth0 | tail -n +2
+    inet6 2001:db8:10:10:200:5eff:fe00:5321/64 scope global dynamic mngtmpaddr
+       valid_lft 14396sec preferred_lft 14396sec
+    inet6 fe80::200:5eff:fe00:5321/64 scope link
+       valid_lft forever preferred_lft forever
+pc-seoyun$ ip -6 route
+2001:db8:10:10::/64 dev eth0 proto kernel metric 256 expires 14395sec pref medium
+fe80::/64 dev eth0 proto kernel metric 256 pref medium
+default via fe80::200:5eff:fe00:5301 dev eth0 proto ra metric 1024
+    expires 175sec hoplimit 64 pref medium

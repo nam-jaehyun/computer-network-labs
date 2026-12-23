@@ -1,0 +1,12 @@
+직원 PC($)와 isp-gw(#)에서 실행 (tcpdump 4.99.4, 가상 망, 시각은 실행마다 다르다)
+$ ping -c 3 -q pc-busan
+PING pc-busan (10.20.10.21) 56(84) bytes of data.
+
+--- pc-busan ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2054ms
+rtt min/avg/max/mdev = 0.186/0.212/0.244/0.023 ms
+# tcpdump -r esp.pcap -nn -c 4 esp
+10:16:43.179126 IP 198.51.100.2 > 198.51.100.22: ESP(spi=0x00001001,seq=0x1), length 120
+10:16:43.179186 IP 198.51.100.22 > 198.51.100.2: ESP(spi=0x00002001,seq=0x1), length 120
+10:16:44.208894 IP 198.51.100.2 > 198.51.100.22: ESP(spi=0x00001001,seq=0x2), length 120
+10:16:44.208955 IP 198.51.100.22 > 198.51.100.2: ESP(spi=0x00002001,seq=0x2), length 120

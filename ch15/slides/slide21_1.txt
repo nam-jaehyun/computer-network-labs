@@ -1,0 +1,10 @@
+office-gw에서 실행 (편집: 오른쪽 열과 일부 줄 생략, 시간 값은 실행마다 다르다)
+office-gw# show ip ospf neighbor
+Neighbor ID     Pri State           Up Time         Dead Time Address
+10.255.255.3      1 Full/-          41.629s           39.450s 10.255.0.2
+10.255.255.2      1 Full/-          41.629s           38.911s 10.255.0.6
+
+office-gw# show ip ospf interface to-busan
+to-busan is up
+  Router ID 10.255.255.1, Network Type POINTOPOINT, Cost: 100
+  Timer intervals configured, Hello 10s, Dead 40s, Wait 40s, Retransmit 5

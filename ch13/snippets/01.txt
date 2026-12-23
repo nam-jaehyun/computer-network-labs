@@ -1,0 +1,8 @@
+office-gw# nft -f snat.nft
+office-gw# nft list ruleset
+table ip nat {
+    chain postrouting {
+        type nat hook postrouting priority srcnat; policy accept;
+        oifname "wan0" ip saddr 10.10.0.0/16 snat to 198.51.100.2
+    }
+}

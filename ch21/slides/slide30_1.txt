@@ -1,0 +1,11 @@
+고객 PC에서 실행 (Ubuntu 24.04, 가상 망, U=http://www.example.com, 값은 실행마다 조금씩 다르다)
+$ curl --http1.0 -s -w '%{time_connect} %{time_total}\n' \
+    -o /dev/null -o /dev/null -o /dev/null $U/{tours/jeju,css/site.css,js/app.js}
+0.020761 0.041575
+0.020374 0.041188
+0.020305 0.041089
+$ curl --http1.1 -s -w '%{time_connect} %{time_total}\n' \
+    -o /dev/null -o /dev/null -o /dev/null $U/{tours/jeju,css/site.css,js/app.js}
+0.021048 0.041663
+0.000000 0.020327
+0.000000 0.020741

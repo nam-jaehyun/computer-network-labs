@@ -1,0 +1,13 @@
+세 장비에서 실행 (Ubuntu 24.04, 가상 망, 3회: 반복 2.699~2.727초, 동시 0.042~0.046초)
+pc-seoyun$ TIMEFORMAT='real %3R s'
+www$ ./rsvd
+pc-taemin$ (sleep 3; echo LOOKUP K7Q2M9) | nc -q 1 www.example.com 7700 > /dev/null &
+pc-seoyun$ time ./rsv K7Q2M9
+OK K7Q2M9 JEJU 2026-12-24 2
+real 2.699 s
+www$ ^C   (rsvd 창에서 Ctrl+C로 끝낸다)
+www$ ./rsvd_fork
+pc-taemin$ (sleep 3; echo LOOKUP K7Q2M9) | nc -q 1 www.example.com 7700 > /dev/null &
+pc-seoyun$ time ./rsv K7Q2M9
+OK K7Q2M9 JEJU 2026-12-24 2
+real 0.042 s

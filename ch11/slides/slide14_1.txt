@@ -1,0 +1,10 @@
+jeju-guest1에서 실행 (Ubuntu 24.04, 가상 망)
+# ip route
+default via 10.20.20.65 dev eth0 
+10.20.20.64/27 dev eth0 proto kernel scope link src 10.20.20.70 
+# ip route get 10.20.20.80
+10.20.20.80 dev eth0 src 10.20.20.70 uid 0 
+    cache 
+# ip route get 10.20.20.10
+10.20.20.10 via 10.20.20.65 dev eth0 src 10.20.20.70 uid 0 
+    cache 

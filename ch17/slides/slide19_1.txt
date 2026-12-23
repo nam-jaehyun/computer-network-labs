@@ -1,0 +1,14 @@
+연결 두 개를 열어 둔 채 실행 (ss, iproute2 6.1.0, 가상 망)
+$ ss -tn                                  # 직원 PC
+State Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+ESTAB 0      0        10.10.10.21:32928 203.0.113.10:80
+ESTAB 0      0        10.10.10.21:32944 203.0.113.10:80
+
+$ ss -tan                                 # 웹 서버
+State     Recv-Q Send-Q Local Address:Port Peer Address:Port Process
+LISTEN    0      5            0.0.0.0:80        0.0.0.0:*
+TIME-WAIT 0      0       203.0.113.10:80    10.10.10.21:43634
+TIME-WAIT 0      0       203.0.113.10:80    10.10.10.21:43646
+TIME-WAIT 0      0       203.0.113.10:80    10.10.10.21:43652
+ESTAB     0      0       203.0.113.10:80    10.10.10.21:32944
+ESTAB     0      0       203.0.113.10:80    10.10.10.21:32928

@@ -1,0 +1,4 @@
+직원 PC에서 잡은 Query와 응답 (q.pcap) (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+$ tcpdump -n -t -q -r q.pcap 2>/dev/null
+IP 10.10.10.21.37680 > 203.0.113.53.53: UDP, length 56
+IP 203.0.113.53.53 > 10.10.10.21.37680: UDP, length 60

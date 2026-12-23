@@ -1,0 +1,13 @@
+example.com.zone (named-checkzone: OK)
+$TTL 3600
+@     IN SOA  ns1.example.com. hostmaster.example.com. (
+              2026110701 7200 900 1209600 300 )
+      IN NS   ns1.example.com.
+      IN NS   ns2.example.com.
+      IN MX   10 mail.example.com.
+ns1   IN A    203.0.113.53
+ns2   IN A    198.51.100.120
+www   300 IN A     203.0.113.10
+www   300 IN AAAA  2001:db8:203::10
+book  IN CNAME www.example.com.
+mail  IN A    203.0.113.25

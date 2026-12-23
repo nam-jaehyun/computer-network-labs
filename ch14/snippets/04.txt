@@ -1,0 +1,11 @@
+office-gw# ip route get 10.10.20.10
+10.10.20.10 dev srv0 src 10.10.20.1 uid 0 
+    cache 
+office-gw# ip route get 10.20.10.21
+10.20.10.21 via 10.255.0.2 dev bsn0 src 10.255.0.1 uid 0 
+    cache 
+office-gw# ip route get 10.40.1.5
+RTNETLINK answers: No route to host
+office-gw# ip route get 203.0.113.10
+203.0.113.10 via 198.51.100.1 dev wan0 src 198.51.100.2 uid 0 
+    cache 

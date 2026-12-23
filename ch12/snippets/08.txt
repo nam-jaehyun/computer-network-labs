@@ -1,0 +1,7 @@
+Lease 2분 실험, office-gw에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 다르다), 앞 세 줄 생략
+# tshark -n -r renew.pcap -T fields -E separator=/s \
+    -e frame.time_relative -e ip.src -e ip.dst -e _ws.col.info
+3.014516278 10.10.10.1 10.10.10.140 DHCP ACK      - Transaction ID 0xb1ef30f5
+67.752826642 10.10.10.140 10.10.10.1 DHCP Request  - Transaction ID 0x46f14cfa
+67.760085639 10.10.10.1 10.10.10.140 DHCP ACK      - Transaction ID 0x46f14cfa
+74.695513512 10.10.10.140 10.10.10.1 DHCP Release  - Transaction ID 0xa3e3c2bd

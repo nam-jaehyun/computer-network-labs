@@ -1,0 +1,7 @@
+office-gw에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다), ACK 직후
+# tshark -n -r dhcp.pcap -Y arp -T fields -E separator=/s \
+    -e frame.time_relative -e eth.src -e eth.dst -e _ws.col.info
+0.022067536 00:00:5e:00:53:22 ff:ff:ff:ff:ff:ff Who has 10.10.10.22? (ARP Probe)
+1.107702574 00:00:5e:00:53:22 ff:ff:ff:ff:ff:ff Who has 10.10.10.22? (ARP Probe)
+2.985126422 00:00:5e:00:53:22 ff:ff:ff:ff:ff:ff Who has 10.10.10.22? (ARP Probe)
+4.987029738 00:00:5e:00:53:22 ff:ff:ff:ff:ff:ff ARP Announcement for 10.10.10.22

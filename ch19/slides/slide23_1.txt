@@ -1,0 +1,6 @@
+order.c 실행 (Ubuntu 24.04, x86-64)
+$ ./order
+7700 = 0x1e14
+port (host order)        14 1e
+htons(port)              1e 14
+inet_pton(203.0.113.10)  cb 00 71 0a

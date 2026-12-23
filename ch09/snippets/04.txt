@@ -1,0 +1,12 @@
+# bridge vlan show
+port              vlan-id
+p10               20 PVID Egress Untagged
+p3                10
+                  30
+                  99
+p4                10
+                  99
+p1                10
+                  20
+                  30
+                  99

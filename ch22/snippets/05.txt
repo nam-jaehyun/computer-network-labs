@@ -1,0 +1,13 @@
+mx.example.net에 저장된 예약 확정 메일의 앞 12줄 (Postfix 3.8.6, 가상 망)
+Return-Path: <seoyun@example.com>
+X-Original-To: traveler@example.net
+Delivered-To: traveler@example.net
+Received: from mail.example.com (mail.example.com [203.0.113.25])
+        by mx.example.net (Postfix) with ESMTP id 1081AC961E
+        for <traveler@example.net>; Sat,  7 Nov 2026 20:58:59 +0900 (KST)
+Received: from pc-seoyun (pc-seoyun.example.com [10.10.10.21])
+        by mail.example.com (Postfix) with ESMTPA id 0BC4DC961C
+        for <traveler@example.net>; Sat,  7 Nov 2026 20:58:59 +0900 (KST)
+Content-Type: multipart/mixed; boundary="=_gr0042"
+MIME-Version: 1.0
+From: =?utf-8?b?6rWs66aE7J6Q66as7Jes7ZaJIOyYiOyVve2MgA==?= <seoyun@example.com>

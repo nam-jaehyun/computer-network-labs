@@ -1,0 +1,6 @@
+웹 서버에서 실행 (trip.html을 세 번 보낸 직후, ss, iproute2 6.1.0)
+# ss -tano state time-wait
+Recv-Q Send-Q Local Address:Port Peer Address:Port Process
+0      0       203.0.113.10:80    10.10.10.21:43634 timer:(timewait,49sec,0)
+0      0       203.0.113.10:80    10.10.10.21:43646 timer:(timewait,53sec,0)
+0      0       203.0.113.10:80    10.10.10.21:43652 timer:(timewait,57sec,0)

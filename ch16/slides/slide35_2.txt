@@ -1,0 +1,6 @@
+직원 PC Terminal 2: Query (1초 기다림, 최대 3번)
+$ dig @ns1.example.com www.example.com +timeout=1 +tries=3
+;; communications error to 203.0.113.53#53: timed out
+;; communications error to 203.0.113.53#53: timed out
+;; communications error to 203.0.113.53#53: timed out
+;; no servers could be reached

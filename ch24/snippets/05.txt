@@ -1,0 +1,6 @@
+office-gw에서 실행 (Ubuntu 24.04, iproute2 6.1.0, 가상 망)
+# ip xfrm policy list dir out
+src 10.10.10.0/24 dst 10.20.10.0/24
+        dir out priority 0
+        tmpl src 198.51.100.2 dst 198.51.100.22
+                proto esp reqid 0 mode tunnel

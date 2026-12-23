@@ -1,0 +1,5 @@
+직원 PC에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+$ dig @ns1.example.com www.example.com | grep -E '^www|time:|SERVER'
+www.example.com.        0       IN      A       203.0.113.10
+;; Query time: 17 msec
+;; SERVER: 203.0.113.53#53(ns1.example.com) (UDP)

@@ -1,0 +1,12 @@
+앞 페이지에 이어지는 IMAP 대화 (값은 실행마다 다를 수 있다)
+C: a3 FETCH 2 (FLAGS BODY.PEEK[HEADER.FIELDS (SUBJECT)])
+S: * 2 FETCH (FLAGS (\Recent) BODY[HEADER.FIELDS (SUBJECT)] {73}
+S: Subject: =?utf-8?b?7JiI7JW9IO2ZleyglSDslYjrgrQgKEdSLTI2MTEtMDA0Mik=?=
+S: )
+S: a3 OK Fetch completed (0.002 + 0.000 + 0.001 secs).
+C: a4 STORE 2 +FLAGS (\Seen)
+S: * 2 FETCH (FLAGS (\Seen \Recent))
+S: a4 OK Store completed (0.001 + 0.000 secs).
+C: a5 LOGOUT
+S: * BYE Logging out
+S: a5 OK Logout completed (0.001 + 0.000 secs).

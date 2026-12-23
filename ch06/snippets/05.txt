@@ -1,0 +1,10 @@
+sent [LCP ConfReq id=0x1 <asyncmap 0x0> <magic 0x2f8c2888> <pcomp> <accomp>]
+rcvd [LCP ConfAck id=0x1 <asyncmap 0x0> <magic 0x2f8c2888> <pcomp> <accomp>]
+rcvd [LCP ConfReq id=0x1 <asyncmap 0x0> <magic 0x5bb4c050> <pcomp> <accomp>]
+sent [LCP ConfAck id=0x1 <asyncmap 0x0> <magic 0x5bb4c050> <pcomp> <accomp>]
+sent [IPCP ConfReq id=0x1 <addr 10.255.0.1>]
+rcvd [IPCP ConfReq id=0x1 <addr 10.255.0.2>]
+sent [IPCP ConfAck id=0x1 <addr 10.255.0.2>]
+rcvd [IPCP ConfAck id=0x1 <addr 10.255.0.1>]
+local  IP address 10.255.0.1
+remote IP address 10.255.0.2

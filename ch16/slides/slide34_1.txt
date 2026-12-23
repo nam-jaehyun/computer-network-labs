@@ -1,0 +1,4 @@
+직원 PC Terminal 1: Capture (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+$ sudo tcpdump -n -t -q -c 2 'udp port 53 or icmp' 2>/dev/null
+IP 10.10.10.21.59314 > 203.0.113.10.53: UDP, length 56
+IP 203.0.113.10 > 10.10.10.21: ICMP 203.0.113.10 udp port 53 unreachable, length 92

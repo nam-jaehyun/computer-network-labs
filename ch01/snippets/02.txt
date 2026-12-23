@@ -1,0 +1,5 @@
+$ traceroute www.example.com
+traceroute to www.example.com (203.0.113.10), 30 hops max, 60 byte packets
+ 1  office-gw (10.10.10.1)  0.070 ms  0.008 ms  0.004 ms
+ 2  isp-gw (198.51.100.1)  6.081 ms  6.068 ms  6.075 ms
+ 3  www.example.com (203.0.113.10)  16.132 ms  16.122 ms  16.114 ms

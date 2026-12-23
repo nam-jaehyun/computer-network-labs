@@ -1,0 +1,9 @@
+고객 PC에서 실행 (Ubuntu 24.04, 가상 망, U=http://www.example.com)
+$ curl -sI $U/tours/jeju | grep -iE '^(HTTP|etag|cache-control|content-length)'
+HTTP/1.1 200 OK
+Content-Length: 604
+ETag: "6aeef4dc-25c"
+Cache-Control: max-age=60
+$ curl -sI -H 'If-None-Match: "6aeef4dc-25c"' $U/tours/jeju | grep -iE '^(HTTP|etag)'
+HTTP/1.1 304 Not Modified
+ETag: "6aeef4dc-25c"

@@ -1,0 +1,10 @@
+office-gw에서 Capture, pc-seoyun이 ping 한 번 (가상 망, 편집: 긴 줄을 둘로 나눔, id는 실행마다 다르다)
+# tcpdump -t -e -n -i lan0 -c 4 'arp or icmp'
+00:00:5e:00:53:21 > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 42:
+    Request who-has 10.10.10.1 tell 10.10.10.21, length 28
+00:00:5e:00:53:01 > 00:00:5e:00:53:21, ethertype ARP (0x0806), length 42:
+    Reply 10.10.10.1 is-at 00:00:5e:00:53:01, length 28
+00:00:5e:00:53:21 > 00:00:5e:00:53:01, ethertype IPv4 (0x0800), length 98:
+    10.10.10.21 > 10.10.10.1: ICMP echo request, id 23606, seq 1, length 64
+00:00:5e:00:53:01 > 00:00:5e:00:53:21, ethertype IPv4 (0x0800), length 98:
+    10.10.10.1 > 10.10.10.21: ICMP echo reply, id 23606, seq 1, length 64

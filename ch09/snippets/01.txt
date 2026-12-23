@@ -1,0 +1,8 @@
+# tcpdump -t -e -nn -i p1 icmp
+00:00:5e:00:53:21 > 00:00:5e:00:53:22, ethertype IPv4 (0x0800),
+  length 98: 10.10.10.21 > 10.10.10.22: ICMP echo request, id 25709, seq 1, length 64
+
+# tcpdump -t -e -nn -i p24 icmp
+00:00:5e:00:53:21 > 00:00:5e:00:53:22, ethertype 802.1Q (0x8100),
+  length 102: vlan 10, p 0, ethertype IPv4 (0x0800),
+  10.10.10.21 > 10.10.10.22: ICMP echo request, id 25709, seq 1, length 64

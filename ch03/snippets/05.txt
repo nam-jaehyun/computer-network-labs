@@ -1,0 +1,6 @@
+직원 PC에서 실행 (가상 망, 값은 실행마다 조금씩 다르다)
+$ sudo tcpdump -n -ttttt -i eth0 -c 4 icmp 2>/dev/null
+ 00:00:00.000000 IP 10.10.10.21 > 203.0.113.10: ICMP echo request, id 31983, seq 1, length 64
+ 00:00:00.016131 IP 203.0.113.10 > 10.10.10.21: ICMP echo reply, id 31983, seq 1, length 64
+ 00:00:01.001466 IP 10.10.10.21 > 203.0.113.10: ICMP echo request, id 31983, seq 2, length 64
+ 00:00:01.017802 IP 203.0.113.10 > 10.10.10.21: ICMP echo reply, id 31983, seq 2, length 64

@@ -1,0 +1,13 @@
+직원 PC에서 실행 (tshark 4.2.2, 가상 망, 값은 실행마다 조금씩 다르다)
+# tshark -r trip.pcap -t r.3 -c 3 \
+    -o 'gui.column.format:"No.","%m","Time","%t","Info","%i"' --disable-protocol http
+    1      0.000 43634 → 80 [SYN] Seq=0 Win=64240 Len=0 MSS=1460 SACK_PERM WS=128
+    2      0.032 80 → 43634 [SYN, ACK] Seq=0 Ack=1 Win=64240 Len=0 MSS=1460 SACK_PERM WS=128
+    3      0.032 43634 → 80 [ACK] Seq=1 Ack=1 Win=64256 Len=0
+
+# tshark -r trip.pcap -c 3 -T fields -E header=y \
+    -e frame.number -e tcp.seq_raw -e tcp.ack_raw
+frame.number    tcp.seq_raw     tcp.ack_raw
+1       4171408356      0
+2       394330692       4171408357
+3       4171408357      394330693

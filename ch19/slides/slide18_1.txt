@@ -1,0 +1,13 @@
+rsvd.c 발췌 (C, 오류 처리 일부 생략)
+int lfd = socket(AF_INET, SOCK_STREAM, 0);                   /* ① */
+int on = 1;
+setsockopt(lfd, SOL_SOCKET, SO_REUSEADDR, &on, sizeof on);   /* 재시작 시 주소 재사용 */
+
+struct sockaddr_in addr = {0};
+addr.sin_family = AF_INET;
+addr.sin_addr.s_addr = htonl(INADDR_ANY);                    /* 모든 인터페이스 */
+addr.sin_port = htons(PORT);                                 /* 7700 */
+if (bind(lfd, (struct sockaddr *)&addr, sizeof addr) < 0) {  /* ② */
+    perror("bind");
+    return 1;
+}

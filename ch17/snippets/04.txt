@@ -1,0 +1,12 @@
+직원 PC에서 실행 (isp-gw에서 SYN을 모두 버림, 값은 실행마다 조금씩 다르다)
+# tshark -r syn.pcap -T fields -E header=y \
+    -e frame.number -e frame.time_relative -e tcp.seq_raw
+frame.number    frame.time_relative     tcp.seq_raw
+1       0.000000000     1178153903
+2       1.040057142     1178153903
+3       2.064077174     1178153903
+4       3.088059220     1178153903
+5       4.112055964     1178153903
+6       5.136060054     1178153903
+7       7.184066258     1178153903
+8       11.216057587    1178153903

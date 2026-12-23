@@ -1,0 +1,8 @@
+pc-seoyun# ip -br addr
+lo               UNKNOWN        127.0.0.1/8
+eth0@if3         UP             10.10.10.21/24
+
+office-gw# ip -br addr
+lo               UNKNOWN        127.0.0.1/8
+lan0@if5         UP             10.10.10.1/24
+wan0@if2         UP             198.51.100.2/30

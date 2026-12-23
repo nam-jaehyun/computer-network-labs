@@ -1,0 +1,4 @@
+pc-seoyun: 처음 묻는다 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+$ dig +noall +answer +stats www.example.com | head -2
+www.example.com.        300     IN      A       203.0.113.10
+;; Query time: 53 msec

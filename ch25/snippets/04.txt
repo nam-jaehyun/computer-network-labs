@@ -1,0 +1,5 @@
+가상 망에서 실행 (iproute2 6.1.0, iperf3 3.16, 괄호 안은 실행한 장비, 결과는 10초씩 3회의 범위)
+# tc qdisc add dev wan0 root tbf rate 5mbit burst 10kb latency 50ms      (office-gw)
+# tc qdisc add dev cust0 handle ffff: ingress                            (isp-gw)
+# tc filter add dev cust0 parent ffff: protocol ip u32 match u32 0 0 \
+      police rate 5mbit burst 10kb drop flowid :1

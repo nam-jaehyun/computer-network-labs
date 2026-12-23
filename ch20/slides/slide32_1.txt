@@ -1,0 +1,7 @@
+직원 PC에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+$ dig +noedns wwww.example.com | grep -E 'status|Query time'
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 37513
+;; Query time: 52 msec
+$ dig +noedns wwww.example.com | grep -E 'status|Query time'
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 33283
+;; Query time: 0 msec

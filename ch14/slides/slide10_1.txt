@@ -1,0 +1,10 @@
+pc-seoyun에서 실행 (Ubuntu 24.04, 가상 망)
+pc-seoyun# ip route
+default via 10.10.10.1 dev eth0 
+10.10.10.0/24 dev eth0 proto kernel scope link src 10.10.10.21 
+pc-seoyun# ip route get 10.10.10.22
+10.10.10.22 dev eth0 src 10.10.10.21 uid 0 
+    cache 
+pc-seoyun# ip route get 203.0.113.10
+203.0.113.10 via 10.10.10.1 dev eth0 src 10.10.10.21 uid 0 
+    cache 

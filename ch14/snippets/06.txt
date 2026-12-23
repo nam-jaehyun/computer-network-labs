@@ -1,0 +1,9 @@
+busan-gw# ip route add unreachable 10.20.0.0/16
+busan-gw# ip route
+default via 10.255.0.1 dev hq0 
+unreachable 10.20.0.0/16 
+10.20.10.0/24 dev lan0 proto kernel scope link src 10.20.10.1 
+10.255.0.0/30 dev hq0 proto kernel scope link src 10.255.0.2 
+pc-seoyun# ping -c 1 10.20.99.5
+PING 10.20.99.5 (10.20.99.5) 56(84) bytes of data.
+From 10.255.0.2 icmp_seq=1 Destination Host Unreachable

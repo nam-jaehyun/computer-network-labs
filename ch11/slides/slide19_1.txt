@@ -1,0 +1,9 @@
+subnet.c 핵심 부분 (오류 처리 생략, gcc 13.3)
+uint32_t addr = ntohl(in.s_addr);
+uint32_t mask = n ? 0xFFFFFFFFu << (32 - n) : 0;
+uint32_t net  = addr & mask;  /* Host 비트를 0으로 */
+uint32_t bc   = net | ~mask;  /* Host 비트를 1로 */
+
+show("first", net + 1);
+show("last", bc - 1);
+printf("%-10s %u\n", "hosts", bc - net - 1);

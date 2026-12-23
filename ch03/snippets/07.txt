@@ -1,0 +1,4 @@
+$ sudo apt update
+$ sudo apt install -y iproute2 iputils-ping traceroute tcpdump tshark dnsutils \
+    dnsmasq nftables iperf3 curl openssl netcat-openbsd ethtool gcc make \
+    ipcalc conntrack nginx dhcpcd-base

@@ -1,0 +1,12 @@
+rsvd.c 발췌 (C, 오류 처리 일부 생략)
+static void serve(int cfd)
+{
+    char req[128], res[128];
+    ssize_t n = recv(cfd, req, sizeof req - 1, 0);   /* ⑤ 요청 읽기 */
+    if (n > 0) {
+        req[n] = '\0';
+        lookup(req, res, sizeof res);                 /* 응답 줄 만들기 */
+        send(cfd, res, strlen(res), 0);               /* ⑥ 응답 보내기 */
+    }
+    close(cfd);                                       /* ⑦ 연결 Socket 닫기 */
+}

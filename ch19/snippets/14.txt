@@ -1,0 +1,3 @@
+Ubuntu VM에서 실행
+$ sudo bash topo.sh up
+$ sudo ip netns exec web runuser -u $USER -- bash

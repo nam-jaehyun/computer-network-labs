@@ -1,0 +1,13 @@
+격리된 Ubuntu 24.04 실습 VM의 출력 예시 (일부 생략)
+$ sudo bash topo.sh up
+$ sudo ip netns exec office-gw dnsmasq -C dhcp.conf
+$ sudo ip netns exec pc dhcpcd -4 -1 eth0
+eth0: soliciting a DHCP lease
+eth0: offered 10.10.10.21 from 10.10.10.1
+eth0: probing address 10.10.10.21/24
+eth0: leased 10.10.10.21 for 43200 seconds
+eth0: adding route to 10.10.10.0/24
+eth0: adding default route via 10.10.10.1
+$ sudo ip netns exec pc ip -4 addr show eth0
+    inet 10.10.10.21/24 brd 10.10.10.255 scope global dynamic noprefixroute eth0
+       valid_lft 43200sec preferred_lft 37800sec

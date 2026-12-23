@@ -1,0 +1,4 @@
+RFC 6298의 계산 (R: 새로 잰 RTT, 첫 측정에서는 SRTT = R, RTTVAR = R ÷ 2)
+RTTVAR = 0.75 × RTTVAR + 0.25 × |SRTT − R|
+SRTT   = 0.875 × SRTT + 0.125 × R
+RTO    = SRTT + max(G, 4 × RTTVAR)

@@ -1,0 +1,9 @@
+pc-seoyun과 www.example.com에서 실행 (Ubuntu 24.04, 가상 망)
+pc-seoyun$ ./rsv K7Q2M9
+OK K7Q2M9 JEJU 2026-12-24 2
+pc-seoyun$ ./rsv A1B2C3
+NOTFOUND
+www$ ./rsvd
+bind: Address already in use
+pc-seoyun$ ./rsv K7Q2M9 7701
+connect: Connection refused

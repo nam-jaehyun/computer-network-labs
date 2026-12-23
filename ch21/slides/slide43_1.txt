@@ -1,0 +1,12 @@
+고객 PC Shell에서 실행 (Ubuntu 24.04, 가상 망)
+# openssl s_client -connect www.example.com:443 -servername www.example.com \
+    -CAfile ca.pem -brief < /dev/null
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: O = Example Travel, CN = www.example.com
+Hash used: SHA256
+Signature type: RSA-PSS
+Verification: OK
+Server Temp Key: X25519, 253 bits
+DONE

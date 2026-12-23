@@ -1,0 +1,5 @@
+ns1.example.com에서 실행 (-t TCP, -u UDP, -l 기다리는 Socket만, -n 숫자로 표시)
+$ ss -tuln
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+udp   UNCONN 0      0       203.0.113.53:53        0.0.0.0:*
+tcp   LISTEN 0      32      203.0.113.53:53        0.0.0.0:*

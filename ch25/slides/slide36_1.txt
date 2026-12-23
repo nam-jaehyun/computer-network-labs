@@ -1,0 +1,10 @@
+가상 망 (curl은 pc-seoyun, 로그 확인은 Load Balancer, 판정 시간은 실행마다 달라진다)
+$ for i in 1 2 3 4 5 6; do curl -s www.example.com; done | xargs
+web-1 web-2 web-3 web-1 web-2 web-3
+$ grep web-2 haproxy.log | cut -d, -f1-3   # web-2 중지 후
+Server web/web-2 is DOWN, reason: Layer4 connection problem, info: "Connection refused"
+$ for i in 1 2 3 4 5 6; do curl -s www.example.com; done | xargs
+web-1 web-3 web-1 web-3 web-1 web-3
+$ grep web-2 haproxy.log | cut -d, -f1-3   # web-2 재시작 후
+Server web/web-2 is DOWN, reason: Layer4 connection problem, info: "Connection refused"
+Server web/web-2 is UP, reason: Layer7 check passed, code: 200

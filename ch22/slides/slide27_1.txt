@@ -1,0 +1,14 @@
+IMAP 대화 예시 (가상 망, Dovecot 2.3.21, POP3 예시와 별개로 메일 3통이 있는 상태)
+평문 예시 · 실제 로그인 전 TLS 연결 필수
+S: * OK [CAPABILITY IMAP4rev1 IDLE UIDPLUS MOVE AUTH=PLAIN AUTH=LOGIN] mx.e…
+C: a1 LOGIN traveler@example.net [가상 비밀번호 생략]
+S: a1 OK [CAPABILITY IMAP4rev1 IDLE UIDPLUS MOVE] Logged in
+C: a2 SELECT INBOX
+S: * FLAGS (\Answered \Flagged \Deleted \Seen \Draft)
+S: * OK [PERMANENTFLAGS (\Answered \Flagged \Deleted \Seen \Draft \*)] Flag…
+S: * 3 EXISTS
+S: * 3 RECENT
+S: * OK [UNSEEN 1] First unseen.
+S: * OK [UIDVALIDITY 1794052742] UIDs valid
+S: * OK [UIDNEXT 4] Predicted next UID
+S: a2 OK [READ-WRITE] Select completed (0.017 + 0.000 + 0.016 secs).

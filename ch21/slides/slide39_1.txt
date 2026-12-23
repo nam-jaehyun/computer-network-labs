@@ -1,0 +1,6 @@
+isp-gw에서 캡처한 파일 읽기 (고객이 https로 로그인한 동안, 가상 망)
+$ tshark -r https.pcap -Y tls.handshake.type==1 -T fields \
+    -e ip.src -e tls.handshake.extensions_server_name
+192.0.2.77      www.example.com
+$ tshark -r https.pcap -Y "http or urlencoded-form" | wc -l
+0

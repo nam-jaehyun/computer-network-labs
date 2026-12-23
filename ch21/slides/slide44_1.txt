@@ -1,0 +1,14 @@
+고객 PC Shell에서 실행 (Ubuntu 24.04, 가상 망)
+# U=https://www.example.com/tours/jeju
+# curl -sv --cacert ca.pem $U 2>&1 | grep -E 'ALPN|^. using|^> GET|^< HTTP'
+* ALPN: curl offers h2,http/1.1
+* ALPN: server accepted h2
+* using HTTP/2
+> GET /tours/jeju HTTP/2
+< HTTP/2 200
+# curl -sv --http1.1 --cacert ca.pem $U 2>&1 | grep -E 'ALPN|^. using|^> GET|^< HTTP'
+* ALPN: curl offers http/1.1
+* ALPN: server accepted http/1.1
+* using HTTP/1.x
+> GET /tours/jeju HTTP/1.1
+< HTTP/1.1 200 OK

@@ -1,0 +1,8 @@
+office-gw에서 실행 (nftables 1.0.9, tcpdump 4.99.4, 편집: tcpdump의 안내 메시지 생략)
+# tcpdump -i wan0 -n -t -v -c 1 'udp port 5004'
+IP (tos 0x0, ttl 63, id 60827, offset 0, flags [DF], proto UDP (17), length 31)
+    10.10.10.21.40004 > 203.0.113.30.5004: UDP, length 3
+# nft add rule inet qos pre iifname "lan0" udp dport 5004 ip dscp set ef
+# tcpdump -i wan0 -n -t -v -c 1 'udp port 5004'
+IP (tos 0xb8, ttl 63, id 52484, offset 0, flags [DF], proto UDP (17), length 31)
+    10.10.10.21.40004 > 203.0.113.30.5004: UDP, length 3

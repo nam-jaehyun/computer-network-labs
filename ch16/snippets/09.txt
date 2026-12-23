@@ -1,0 +1,4 @@
+$ dig @ns1.example.com www.example.com | grep -E '^www|time:|SERVER'
+www.example.com.        0       IN      A       203.0.113.10
+;; Query time: 17 msec
+;; SERVER: 203.0.113.53#53(ns1.example.com) (UDP)

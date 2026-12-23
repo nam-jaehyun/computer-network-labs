@@ -1,0 +1,5 @@
+직원 PC에서 실행 (가상 망, 사무실 회선 10 Mbps, 값은 실행마다 조금씩 다르다)
+$ ping -c 5 -q -s 56 www.example.com | tail -1
+rtt min/avg/max/mdev = 16.404/16.578/16.638/0.087 ms
+$ ping -c 5 -q -s 1472 www.example.com | tail -1
+rtt min/avg/max/mdev = 18.657/18.811/18.874/0.078 ms

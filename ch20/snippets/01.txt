@@ -1,0 +1,7 @@
+직원 PC에서 실행 (Ubuntu 24.04, 가상 망)
+$ cat /etc/resolv.conf
+nameserver 10.10.20.53
+$ grep '^hosts' /etc/nsswitch.conf
+hosts:          files dns
+$ getent hosts www.example.com
+2001:db8:203::10 www.example.com

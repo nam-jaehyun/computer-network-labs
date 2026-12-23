@@ -1,0 +1,23 @@
+고객 가정 PC에서 실행 (Dovecot 2.3.21, 가상 망)
+$ python3 dialog.py -s mx.example.net 110 pop3.txt
+S: +OK mx.example.net ready
+C: USER traveler@example.net
+S: +OK
+C: PASS Trip-2026-net
+S: +OK Logged in.
+C: STAT
+S: +OK 3 2466
+C: LIST
+S: +OK 3 messages:
+S: 1 457
+S: 2 1362
+S: 3 647
+S: .
+C: RETR 1
+S: +OK 457 octets
+S: (12줄 생략)
+S: .
+C: DELE 1
+S: +OK Marked to be deleted.
+C: QUIT
+S: +OK Logging out, messages deleted.

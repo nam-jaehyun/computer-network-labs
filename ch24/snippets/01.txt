@@ -1,0 +1,12 @@
+직원 PC에서 실행 (Ubuntu 24.04, OpenSSL 3.0.13, Ciphertext는 실행마다 다르다)
+$ printf 'booking=GR2611 card=4000-1234' > msg.txt
+$ openssl enc -aes-256-cbc -pbkdf2 -pass pass:office-key -in msg.txt -out msg.bin
+$ xxd msg.bin
+00000000: 5361 6c74 6564 5f5f 77d8 372a f2c7 e0e7  Salted__w.7*....
+00000010: 52e8 e002 0529 7d08 ad74 f7ce 0d02 10dc  R....)}..t......
+00000020: aa56 3b35 2fb9 9e14 9dbc aed2 770a d756  .V;5/.......w..V
+$ openssl enc -d -aes-256-cbc -pbkdf2 -pass pass:office-key -in msg.bin; echo
+booking=GR2611 card=4000-1234
+$ openssl enc -d -aes-256-cbc -pbkdf2 -pass pass:wrong-key -in msg.bin \
+    -out /dev/null 2>&1 | head -1
+bad decrypt

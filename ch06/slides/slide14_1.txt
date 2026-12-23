@@ -1,0 +1,14 @@
+stuff.c의 stuff() 함수 (main 생략)
+size_t stuff(const uint8_t *in, size_t n, uint8_t *out)
+{
+    size_t k = 0;
+    for (size_t i = 0; i < n; i++) {
+        if (in[i] == 0x7E || in[i] == 0x7D) {
+            out[k++] = 0x7D;
+            out[k++] = in[i] ^ 0x20;
+        } else {
+            out[k++] = in[i];
+        }
+    }
+    return k;
+}

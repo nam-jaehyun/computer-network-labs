@@ -1,0 +1,10 @@
+컴파일 후 www.example.com에서 실행 (Ubuntu 24.04, gcc 13.3, 가상 망)
+$ make rsvd rsv rsvd_fork
+gcc -std=gnu11 -Wall -Wextra -O2    rsvd.c   -o rsvd
+gcc -std=gnu11 -Wall -Wextra -O2    rsv.c   -o rsv
+gcc -std=gnu11 -Wall -Wextra -O2    rsvd_fork.c   -o rsvd_fork
+www$ ./rsvd
+rsvd: listening on port 7700
+www# ss -tlnp | tr -s ' '
+State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+LISTEN 0 8 0.0.0.0:7700 0.0.0.0:* users:(("rsvd",pid=373088,fd=3))

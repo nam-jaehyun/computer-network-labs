@@ -1,0 +1,9 @@
+메시지 수신과 삭제
+C: RETR 1
+S: +OK 457 octets
+S: (12줄 생략)
+S: .
+C: DELE 1
+S: +OK Marked to be deleted.
+C: QUIT
+S: +OK Logging out, messages deleted.

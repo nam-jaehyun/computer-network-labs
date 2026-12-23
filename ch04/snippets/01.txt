@@ -1,0 +1,13 @@
+#include <math.h>
+#include <stdio.h>
+#define FS 8000.0                     /* 샘플링 주파수 (Hz) */
+int main(void) {
+    printf(" n  t(us)  1kHz  7kHz\n");
+    for (int n = 0; n < 8; n++) {
+        double t = n / FS;            /* n번째 샘플 시각 (초) */
+        long q1 = lround(127 * sin(2 * M_PI * 1000 * t));
+        long q7 = lround(127 * sin(2 * M_PI * 7000 * t));
+        printf("%2d %6.1f %5ld %5ld\n", n, t * 1e6, q1, q7);
+    }
+    printf("bit rate: %.0f bps\n", FS * 8);   /* 샘플당 8비트 */
+}

@@ -1,0 +1,6 @@
+pc-seoyun# ip route get 10.10.10.22
+10.10.10.22 dev eth0 src 10.10.10.21 uid 0
+    cache
+pc-seoyun# ip route get 203.0.113.10
+203.0.113.10 via 10.10.10.1 dev eth0 src 10.10.10.21 uid 0
+    cache

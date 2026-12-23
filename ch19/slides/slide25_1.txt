@@ -1,0 +1,6 @@
+실행 결과 (가상 망, 3회 모두 같음)
+pc-seoyun$ ./stream_cli
+send 14 bytes
+send 14 bytes
+www$ ./stream_srv
+recv 28 bytes: LOOKUP K7Q2M9\nLOOKUP P3X8D1\n

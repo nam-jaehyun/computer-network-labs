@@ -1,0 +1,12 @@
+sw-3f# for p in p1 p2 p3; do
+>   bridge link set dev $p learning off
+> done
+sw-3f# ip link set br0 type bridge fdb_flush
+pc-seoyun$ sudo ip neigh flush all
+office-gw$ sudo ip neigh flush all
+00:00:5e:00:53:21 ff:ff:ff:ff:ff:ff ARP
+00:00:5e:00:53:01 00:00:5e:00:53:21 ARP
+00:00:5e:00:53:21 00:00:5e:00:53:01 ICMP
+00:00:5e:00:53:01 00:00:5e:00:53:21 ICMP
+00:00:5e:00:53:21 00:00:5e:00:53:01 ICMP
+00:00:5e:00:53:01 00:00:5e:00:53:21 ICMP

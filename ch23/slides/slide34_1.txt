@@ -1,0 +1,11 @@
+격리된 가상 망의 office-gw 규칙 예시 (Ubuntu 24.04, nftables 1.0.9)
+table inet office_fw {
+    chain forward {
+        type filter hook forward priority filter; policy drop;
+        ct state established,related accept
+        iifname "lan0" oifname "wan0" tcp dport { 80, 443 } accept
+        iifname "lan0" oifname "wan0" udp dport 53 accept
+        iifname "lan0" oifname "wan0" icmp type echo-request accept
+        counter drop
+    }
+}

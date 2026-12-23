@@ -1,0 +1,11 @@
+pc-seoyun에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다), traceroute 출력 생략
+# traceroute -q 1 -N 1 www.example.com
+...
+# tshark -n -r tr1.pcap -T fields -E separator=/s -E occurrence=f \
+    -e ip.src -e ip.dst -e ip.ttl -e _ws.col.info
+10.10.10.21 203.0.113.10 1 36394 → 33434 Len=32
+10.10.10.1 10.10.10.21 64 Time-to-live exceeded (Time to live exceeded in transit)
+10.10.10.21 203.0.113.10 2 48586 → 33435 Len=32
+198.51.100.1 10.10.10.21 63 Time-to-live exceeded (Time to live exceeded in transit)
+10.10.10.21 203.0.113.10 3 43704 → 33436 Len=32
+203.0.113.10 10.10.10.21 62 Destination unreachable (Port unreachable)

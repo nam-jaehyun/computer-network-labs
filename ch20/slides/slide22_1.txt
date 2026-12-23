@@ -1,0 +1,4 @@
+직원 PC에서 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+$ dig book.example.com +noall +answer
+book.example.com.       3600    IN      CNAME   www.example.com.
+www.example.com.        300     IN      A       203.0.113.10

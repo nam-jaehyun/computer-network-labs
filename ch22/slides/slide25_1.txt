@@ -1,0 +1,15 @@
+POP3 대화 예시 (가상 망, Dovecot 2.3.21)
+평문 예시 · 실제 로그인 전 TLS 연결 필수
+S: +OK mx.example.net ready
+C: USER traveler@example.net
+S: +OK
+C: PASS [가상 비밀번호 생략]
+S: +OK Logged in.
+C: STAT
+S: +OK 3 2466
+C: LIST
+S: +OK 3 messages:
+S: 1 457
+S: 2 1362
+S: 3 647
+S: .

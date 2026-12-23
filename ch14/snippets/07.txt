@@ -1,0 +1,2 @@
+office-gw# ip route add 10.20.0.0/16 via 10.255.0.2
+busan-gw# ip route add default via 10.255.0.1

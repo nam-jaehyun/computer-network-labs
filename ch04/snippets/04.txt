@@ -1,0 +1,7 @@
+$ gcc -std=gnu11 -Wall -Wextra -O2 \
+      -o uart uart.c && ./uart
+'G' 0x47  wire: 0 11100010 1
+'O' 0x4F  wire: 0 11110010 1
+bit time  : 8.68 us
+frame time: 86.81 us
+max rate  : 11520 bytes/s

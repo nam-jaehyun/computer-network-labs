@@ -1,0 +1,12 @@
+haproxy.cfg 일부 (HAProxy 2.8.30)
+frontend www
+    bind 203.0.113.10:80
+    default_backend web
+
+backend web
+    balance roundrobin
+    option httpchk GET /health
+    default-server inter 2s fall 3 rise 2
+    server web-1 10.30.10.11:80 check
+    server web-2 10.30.10.12:80 check
+    server web-3 10.30.10.13:80 check

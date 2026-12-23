@@ -1,0 +1,11 @@
+Ubuntu VM에서 실행 (값은 실행마다 조금씩 다르다)
+$ sudo bash topo.sh up
+$ mkdir -p www/download && head -c 10000000 /dev/urandom > www/download/brochure.pdf
+$ sudo ip netns exec web python3 -m http.server 80 --directory www > /dev/null 2>&1 &
+$ sudo ip netns exec pc bash          # 직원 PC 안의 Shell (root)
+# ping -c 3 -q www.example.com
+PING www.example.com (203.0.113.10) 56(84) bytes of data.
+
+--- www.example.com ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 16.218/16.339/16.462/0.099 ms

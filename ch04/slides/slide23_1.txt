@@ -1,0 +1,13 @@
+Ubuntu 24.04, gcc 13.3 (경고 0)
+$ gcc -std=gnu11 -Wall -Wextra -O2 \
+      -o sample sample.c -lm && ./sample
+ n  t(us)  1kHz  7kHz
+ 0    0.0     0     0
+ 1  125.0    90   -90
+ 2  250.0   127  -127
+ 3  375.0    90   -90
+ 4  500.0     0     0
+ 5  625.0   -90    90
+ 6  750.0  -127   127
+ 7  875.0   -90    90
+bit rate: 64000 bps

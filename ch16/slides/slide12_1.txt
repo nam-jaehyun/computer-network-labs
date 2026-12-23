@@ -1,0 +1,5 @@
+직원 PC에서 실행 (Ubuntu 24.04, 가상 망)
+$ sysctl net.ipv4.ip_local_port_range
+net.ipv4.ip_local_port_range = 32768    60999
+$ sysctl net.ipv4.ip_unprivileged_port_start
+net.ipv4.ip_unprivileged_port_start = 1024

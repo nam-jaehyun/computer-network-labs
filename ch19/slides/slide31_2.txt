@@ -1,0 +1,5 @@
+rsvd_udp를 멈춘 뒤 실행 (Ubuntu 24.04, 가상 망, 3회 2.048~2.073초)
+pc-seoyun$ TIMEFORMAT='real %3R s'
+pc-seoyun$ time ./rsv_udp K7Q2M9
+recvfrom: Resource temporarily unavailable
+real 2.073 s

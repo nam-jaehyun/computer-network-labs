@@ -1,0 +1,11 @@
+Address Translation 없이 실행 (Ubuntu 24.04, 가상 망, 값은 실행마다 조금씩 다르다)
+pc-seoyun# ping -c 3 www.example.com
+PING www.example.com (203.0.113.10) 56(84) bytes of data.
+
+--- www.example.com ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2050ms
+www# tcpdump -i eth0 -n -t -c 2 icmp
+IP 10.10.10.21 > 203.0.113.10: ICMP echo request, id 41944, seq 1, length 64
+IP 203.0.113.10 > 10.10.10.21: ICMP echo reply, id 41944, seq 1, length 64
+isp-gw# ip route get 10.10.10.21
+RTNETLINK answers: Network is unreachable

@@ -1,0 +1,14 @@
+line_srv.c 발췌 (C)
+static ssize_t recv_line(int fd, char *buf, size_t size)
+{
+    size_t len = 0;
+    while (len < size - 1) {
+        ssize_t n = recv(fd, buf + len, 1, 0);   /* 한 바이트씩 읽는다 */
+        if (n <= 0)
+            return n == 0 && len > 0 ? -1 : n;   /* 불완전한 줄은 오류 */
+        if (buf[len++] == '\n')
+            break;                               /* 줄 끝 */
+    }
+    buf[len] = '\0';
+    return buf[len - 1] == '\n' ? (ssize_t)len : -1;   /* 줄 끝 없이 Buffer가 차면 오류 */
+}
